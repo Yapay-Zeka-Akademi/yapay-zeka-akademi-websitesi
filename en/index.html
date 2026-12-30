@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapay Zekâ Akademi</title>
+<meta name="description" content="Hands-on AI training and consulting for companies, employees and people who want to build their own product.">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/en/">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+body{margin:0}
+a{color:#1d5fa8}a:hover{color:#12355b}
+:focus-visible{outline:3px solid #e8a317;outline-offset:2px}
+.pk:hover{background:#1b4675}
+.cb:hover{background:#e6edf6}
+details{border-bottom:1px solid #cfd8e3;padding:14px 0}summary{cursor:pointer;font-weight:600}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: #1c2430; background: #ffffff">
+<header>
+<div style="max-width: 1180px; margin: 0 auto; padding: 11px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px">
+<a href="index.html" style="font-size: 21px; font-weight: 700; color: #12355b; text-decoration: none; padding: 6px 0">Yapay Zekâ Akademi</a>
+<nav aria-label="Main menu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 24px">
+<a href="#paketler" style="color: #1c2430; text-decoration: none; padding: 9px 0">Training</a>
+<a href="#danismanlik" style="color: #1c2430; text-decoration: none; padding: 9px 0">Consulting</a>
+<a href="#egitmenler" style="color: #1c2430; text-decoration: none; padding: 9px 0">Instructors</a>
+<a href="#iletisim" style="color: #1d5fa8; font-weight: 700; text-decoration: none; padding: 9px 0">Contact</a>
+<span style="display: inline-block; margin-left: 12px; white-space: nowrap"><a href="../index.html" lang="tr" hreflang="tr" aria-label="Türkçe" style="color: #1c2430; padding: 9px 4px">TR</a><span aria-current="true" style="font-weight: 700; padding: 9px 4px">EN</span></span></nav>
+</div>
+</header>
+<section style="display: flex; flex-wrap: wrap; background: #f3f6fa">
+<div style="flex: 1 1 400px; min-width: 0; box-sizing: border-box; display: flex; justify-content: flex-end; align-items: center; padding: 40px 24px">
+<div style="width: 100%; max-width: 485px">
+<h1 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.15; color: #12355b">We teach you to use AI in your own work</h1>
+<p style="margin: 16px 0 24px; font-size: 19px">Hands-on training and consulting for companies, employees and people who want to build their own product.</p>
+<a href="#iletisim" style="display: inline-block; background: #1d5fa8; color: #ffffff; border-radius: 6px; padding: 11px 24px; font-weight: 600; text-decoration: none">Book a 15-minute intro call</a>
+</div>
+</div>
+<div role="region" aria-roledescription="carousel" aria-label="Photos from our training" style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; background: #ffffff">
+<div style="position: relative; height: clamp(230px, 33vw, 430px); overflow: hidden; background: #d9e3ef">
+<img src="../images/etkinlik-salon.jpg" alt="Participants following a presentation in a hall with their laptops" data-kare="0" aria-hidden="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 0.7s">
+<img src="../images/etkinlik-sunum.jpg" alt="Speaker standing and presenting in front of a screen" data-kare="1" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.7s">
+<img src="../images/etkinlik-sinif.jpg" alt="Participants seated in a classroom layout and a speaker" data-kare="2" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.7s">
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 4px 12px 4px 20px; min-height: 54px; box-sizing: border-box">
+<p style="margin: 0; font-size: 16px" id="kare-yazi">From our events: learning together, hands-on</p>
+<div style="display: flex; flex: none">
+<button type="button" class="cb" id="kare-geri" aria-label="Previous photo" style="width: 44px; height: 44px; border: 0; background: none; color: #12355b; cursor: pointer; border-radius: 6px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12.5 4 L6.5 10 L12.5 16"></path></svg></button>
+<button type="button" class="cb" id="kare-dur" aria-label="Pause slideshow" style="width: 44px; height: 44px; border: 0; background: none; color: #12355b; cursor: pointer; border-radius: 6px"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 4 H8.5 V16 H5 Z M11.5 4 H15 V16 H11.5 Z"></path></svg></button>
+<button type="button" class="cb" id="kare-ileri" aria-label="Next photo" style="width: 44px; height: 44px; border: 0; background: none; color: #12355b; cursor: pointer; border-radius: 6px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7.5 4 L13.5 10 L7.5 16"></path></svg></button>
+</div>
+</div>
+</div>
+</section>
+<section id="paketler" style="background: #12355b; color: #ffffff">
+<div style="max-width: 1180px; margin: 0 auto; padding: 36px 24px 44px">
+<h2 style="margin: 0 0 20px; font-size: 28px; line-height: 1.2">Training packages</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 2px">
+<a class="pk" href="is-hayatinda-yapay-zeka.html" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; color: #ffffff; text-decoration: none; border-top: 4px solid #f0b43c; padding: 20px 24px 20px 0">
+<h3 style="margin: 0; font-size: 25px; line-height: 1.2">AI at Work</h3>
+<p style="margin: 0; flex-grow: 1">Prepare reports, proposals and emails with AI while keeping your data safe.</p>
+<p style="margin: 0; color: #d5e0ec">Business owners, managers and their teams<br><strong style="color: #ffffff">5 sessions</strong></p>
+<span style="font-weight: 700; text-decoration: underline; text-underline-offset: 4px">View the package</span>
+</a>
+<a class="pk" href="kendi-isini-coz.html" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; color: #ffffff; text-decoration: none; border-top: 4px solid #f0b43c; padding: 20px 24px">
+<h3 style="margin: 0; font-size: 25px; line-height: 1.2">Automate Your Own Work</h3>
+<p style="margin: 0; flex-grow: 1">Turn a task you repeat every week into a small tool or automation.</p>
+<p style="margin: 0; color: #d5e0ec">Office workers and small business owners<br><strong style="color: #ffffff">Half a day or 1 day</strong></p>
+<span style="font-weight: 700; text-decoration: underline; text-underline-offset: 4px">View the package</span>
+</a>
+<a class="pk" href="fikirden-urune.html" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; color: #ffffff; text-decoration: none; border-top: 4px solid #f0b43c; padding: 20px 24px">
+<h3 style="margin: 0; font-size: 25px; line-height: 1.2">From Idea to Product</h3>
+<p style="margin: 0; flex-grow: 1">Build the first version of your own idea step by step, without knowing how to code.</p>
+<p style="margin: 0; color: #d5e0ec">People who want to build their own product<br><strong style="color: #ffffff">4 weeks</strong></p>
+<span style="font-weight: 700; text-decoration: underline; text-underline-offset: 4px">View the package</span>
+</a>
+</div>
+</div>
+</section>
+<section id="danismanlik">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 28px 60px">
+<div style="flex: 1 1 280px">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; color: #12355b">Consulting</h2>
+<p style="margin: 0; max-width: 320px">If your app or system is already built, we review it with an independent expert eye.</p>
+</div>
+<div style="flex: 2 1 480px; min-width: 0">
+<a href="kod-degerlendirme.html" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; color: #1c2430; text-decoration: none; border-top: 1px solid #cfd8e3; padding: 18px 0"><span style="flex: 1 1 340px"><strong style="font-size: 21px; color: #1d5fa8; text-decoration: underline; text-underline-offset: 4px">Product and Code Review</strong><br>Individuals and small businesses who built their app with AI</span><span style="flex: 0 1 180px">1 or 3 days</span></a>
+<a href="mimari-degerlendirme.html" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; color: #1c2430; text-decoration: none; border-top: 1px solid #cfd8e3; border-bottom: 1px solid #cfd8e3; padding: 18px 0"><span style="flex: 1 1 340px"><strong style="font-size: 21px; color: #1d5fa8; text-decoration: underline; text-underline-offset: 4px">Architecture Review</strong><br>Organizations, companies and large teams</span><span style="flex: 0 1 180px">A few days or 2-3 weeks</span></a>
+</div>
+</div>
+</section>
+<section id="egitmenler" style="background: #f3f6fa">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px">
+<h2 style="margin: 0 0 28px; font-size: 28px; line-height: 1.2; color: #12355b">Your instructors</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 56px">
+<article style="flex: 1 1 440px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px 26px; align-items: flex-start">
+<img src="../images/ibrahim-yildiz.jpg" alt="İbrahim Yıldız" style="width: 180px; height: 220px; object-fit: cover; border-radius: 6px">
+<div style="flex: 1 1 240px; min-width: 0">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2; color: #12355b">İbrahim Yıldız</h3>
+<p style="margin: 2px 0 10px; font-weight: 600">Software architect</p>
+<p style="margin: 0 0 12px">Has been building software for more than 20 years, in e-commerce, payments, telecom and insurance. Founder of Think &amp; Solve.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px; font-weight: 600"><a href="https://ibrahimyildiz.dev/en/about/" style="padding: 8px 0">About</a><a href="https://linkedin.com/in/yildizib" style="padding: 8px 0">LinkedIn</a><a href="https://github.com/yildizib" style="padding: 8px 0">GitHub</a></div>
+</div>
+</article>
+<article style="flex: 1 1 440px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px 26px; align-items: flex-start">
+<div role="img" aria-label="Hasan Tezgel" style="width: 180px; height: 220px; border-radius: 6px; background: #12355b; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 65px; font-weight: 600; letter-spacing: 1px">HT</div>
+<div style="flex: 1 1 240px; min-width: 0">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2; color: #12355b">Hasan Tezgel</h3>
+<p style="margin: 2px 0 10px; font-weight: 600">AI instructor and consultant</p>
+<p style="margin: 0 0 12px">Physics engineer, working in internet technologies since 1997. Founded HasNet and Yapay Zekâ Akademi in 2017.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px; font-weight: 600"><a href="https://hasan.tezgel.com/en/about/" style="padding: 8px 0">About</a><a href="https://www.linkedin.com/in/hasantezgel/" style="padding: 8px 0">LinkedIn</a></div>
+</div>
+</article>
+</div>
+<p style="margin: 36px 0 0; padding-top: 18px; border-top: 1px solid #cfd8e3; max-width: 760px"><strong>Past training and events:</strong> data science meetups in 2018 and the hands-on courses that followed.</p>
+</div>
+</section>
+<section>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start">
+<div id="iletisim" style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; color: #12355b">Tell us about your work in 15 minutes</h2>
+<p style="margin: 0 0 20px">Let’s find the right package together. The price depends on the scope; we send a quote after the call.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:egitim@yapayzekaakademi.com.tr?subject=Intro%20call&amp;body=The%20task%20that%20wears%20you%20out%20the%20most%3A%0D%0A%0D%0AYour%20company%20or%20profession%3A%0D%0A%0D%0ADays%20and%20times%20that%20suit%20you%3A%0D%0A" style="background: #1d5fa8; color: #ffffff; border: 2px solid #1d5fa8; border-radius: 6px; padding: 9px 22px; font-weight: 600; text-decoration: none">Send an email</a>
+<a target="_blank" rel="noopener" href="https://forms.gle/1RmMqEYQk1VoGE9x5" style="background: #ffffff; color: #1d5fa8; border: 2px solid #1d5fa8; border-radius: 6px; padding: 9px 22px; font-weight: 600; text-decoration: none">Fill in the form (in Turkish)</a>
+</div>
+<p style="margin: 14px 0 0">egitim@yapayzekaakademi.com.tr</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0; font-size: 28px; line-height: 1.2; color: #12355b">Frequently asked questions</h2>
+<details><summary>Do I need technical knowledge?</summary><p style="margin: 8px 0 0">No. Being able to describe your work or your idea is enough.</p></details>
+<details><summary>Do we have to give our company data to AI?</summary><p style="margin: 8px 0 0">No. We teach you to separate and mask sensitive information. Masking reduces the risk; it does not guarantee security on its own.</p></details>
+<details><summary>What happens after the training?</summary><p style="margin: 8px 0 0">You get 15 or 30 days of support, depending on the package.</p></details>
+</div>
+</div>
+</section>
+<footer style="background: #12355b; color: #ffffff">
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 36px">
+<div style="flex: 1 1 240px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 21 V4 H15 V21"></path><path d="M15 9 H20 V21"></path><path d="M3 21 H21"></path><path d="M8.5 8 H11.5 M8.5 12 H11.5 M8.5 16 H11.5"></path></svg><div style="min-width: 0"><strong>Yapay Zekâ Akademi</strong><br>HasNet Bilgi Teknolojileri Ltd. Şti.</div></div>
+<div style="flex: 1 1 190px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 4 H9 L11 9 L8.5 10.5 A11 11 0 0 0 13.5 15.5 L15 13 L20 15 V19 A2 2 0 0 1 18 21 A16 16 0 0 1 3 6 A2 2 0 0 1 5 4 Z"></path></svg><div style="min-width: 0"><strong>Phone</strong><br><a href="tel:+908504304050" style="color: #ffffff">+90 850 430 40 50</a></div></div>
+<div style="flex: 1 1 270px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 6 H21 V18 H3 Z"></path><path d="M3 7 L12 13.5 L21 7"></path></svg><div style="min-width: 0"><strong>Email</strong><br><a href="mailto:egitim@yapayzekaakademi.com.tr" style="color: #ffffff; overflow-wrap: anywhere">egitim@yapayzekaakademi.com.tr</a></div></div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"></path><circle cx="12" cy="9.8" r="2.3"></circle></svg><div style="min-width: 0"><strong>Address</strong><br>Valide-i Atik Mah. Nuhkuyusu Cad. No: 219/5, 34664 Üsküdar / İstanbul</div></div>
+</div>
+<p style="margin: 32px 0 0; padding-top: 16px; border-top: 1px solid #3d5c80; font-size: 14px; color: #d5e0ec"><a href="kvkk-ve-gizlilik.html" style="color: #ffffff">Privacy and data protection</a></p>
+</div>
+</footer>
+</div>
+<script>
+(function(){
+  var i=0,n=3,mq=matchMedia('(prefers-reduced-motion: reduce)'),play=!mq.matches;
+  var img=document.querySelectorAll('[data-kare]'),cap=document.getElementById('kare-yazi'),t=document.getElementById('kare-dur'),ic=t.querySelector('path');
+  var c=['From our events: learning together, hands-on', 'From our events: presentation', 'From our events: classroom work'];
+  function ciz(){for(var k=0;k<n;k++){img[k].style.opacity=k===i?1:0;img[k].setAttribute('aria-hidden',k===i?'false':'true');}
+    cap.textContent=c[i];t.setAttribute('aria-label',play?'Pause slideshow':'Play slideshow');
+    ic.setAttribute('d',play?'M5 4 H8.5 V16 H5 Z M11.5 4 H15 V16 H11.5 Z':'M6 3.5 L16 10 L6 16.5 Z');}
+  function git(d){i=(i+d+n)%n;play=false;ciz();}
+  document.getElementById('kare-geri').onclick=function(){git(-1);};
+  document.getElementById('kare-ileri').onclick=function(){git(1);};
+  t.onclick=function(){play=!play;ciz();};
+  setInterval(function(){if(play){i=(i+1)%n;ciz();}},6000);ciz();
+})();
+</script>
+</body>
+</html>
