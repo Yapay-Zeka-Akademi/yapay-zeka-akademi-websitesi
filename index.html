@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapay Zekâ Akademi</title>
+<meta name="description" content="Şirketler, çalışanlar ve kendi ürününü yapmak isteyenler için uygulamalı yapay zekâ eğitimi ve danışmanlığı.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+body{margin:0}
+a{color:#1d5fa8}a:hover{color:#12355b}
+:focus-visible{outline:3px solid #e8a317;outline-offset:2px}
+.pk:hover{background:#1b4675}
+.cb:hover{background:#e6edf6}
+details{border-bottom:1px solid #cfd8e3;padding:14px 0}summary{cursor:pointer;font-weight:600}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: #1c2430; background: #ffffff">
+<div style="background: #fff4d6; text-align: center; font-size: 14px; padding: 4px 16px">Taslak. Metinler ve fotoğraf izinleri henüz onaylanmadı.</div>
+<header>
+<div style="max-width: 1180px; margin: 0 auto; padding: 11px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px">
+<a href="index.html" style="font-size: 21px; font-weight: 700; color: #12355b; text-decoration: none; padding: 6px 0">Yapay Zekâ Akademi</a>
+<nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 24px">
+<a href="#paketler" style="color: #1c2430; text-decoration: none; padding: 9px 0">Eğitimler</a>
+<a href="#danismanlik" style="color: #1c2430; text-decoration: none; padding: 9px 0">Danışmanlık</a>
+<a href="#egitmenler" style="color: #1c2430; text-decoration: none; padding: 9px 0">Eğitmenler</a>
+<a href="#iletisim" style="color: #1d5fa8; font-weight: 700; text-decoration: none; padding: 9px 0">İletişim</a>
+</nav>
+</div>
+</header>
+<section style="display: flex; flex-wrap: wrap; background: #f3f6fa">
+<div style="flex: 1 1 400px; min-width: 0; box-sizing: border-box; display: flex; justify-content: flex-end; align-items: center; padding: 40px 24px">
+<div style="width: 100%; max-width: 485px">
+<h1 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.15; color: #12355b">Yapay zekâyı kendi işinizde kullanmayı öğretiyoruz</h1>
+<p style="margin: 16px 0 24px; font-size: 19px">Şirketler, çalışanlar ve kendi ürününü yapmak isteyenler için uygulamalı eğitim ve danışmanlık.</p>
+<a href="#iletisim" style="display: inline-block; background: #1d5fa8; color: #ffffff; border-radius: 6px; padding: 11px 24px; font-weight: 600; text-decoration: none">15 dakikalık ön görüşme isteyin</a>
+</div>
+</div>
+<div role="region" aria-roledescription="carousel" aria-label="Eğitimlerden görüntüler" style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; background: #ffffff">
+<div style="position: relative; height: clamp(230px, 33vw, 430px); overflow: hidden; background: #d9e3ef">
+<img src="images/etkinlik-salon.jpg" alt="Salonda dizüstü bilgisayarlarıyla sunumu izleyen katılımcılar" data-kare="0" aria-hidden="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 0.7s">
+<img src="images/etkinlik-sunum.jpg" alt="Perdenin önünde ayakta anlatan konuşmacı" data-kare="1" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.7s">
+<img src="images/etkinlik-sinif.jpg" alt="Sınıf düzeninde oturan katılımcılar ve konuşmacı" data-kare="2" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.7s">
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 4px 12px 4px 20px; min-height: 54px; box-sizing: border-box">
+<p style="margin: 0; font-size: 16px" id="kare-yazi">Etkinliklerimizden: birlikte, uygulayarak</p>
+<div style="display: flex; flex: none">
+<button type="button" class="cb" id="kare-geri" aria-label="Önceki görüntü" style="width: 44px; height: 44px; border: 0; background: none; color: #12355b; cursor: pointer; border-radius: 6px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12.5 4 L6.5 10 L12.5 16"></path></svg></button>
+<button type="button" class="cb" id="kare-dur" aria-label="Geçişi durdur" style="width: 44px; height: 44px; border: 0; background: none; color: #12355b; cursor: pointer; border-radius: 6px"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 4 H8.5 V16 H5 Z M11.5 4 H15 V16 H11.5 Z"></path></svg></button>
+<button type="button" class="cb" id="kare-ileri" aria-label="Sonraki görüntü" style="width: 44px; height: 44px; border: 0; background: none; color: #12355b; cursor: pointer; border-radius: 6px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7.5 4 L13.5 10 L7.5 16"></path></svg></button>
+</div>
+</div>
+</div>
+</section>
+<section id="paketler" style="background: #12355b; color: #ffffff">
+<div style="max-width: 1180px; margin: 0 auto; padding: 36px 24px 44px">
+<h2 style="margin: 0 0 20px; font-size: 28px; line-height: 1.2">Eğitim paketleri</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 2px">
+<a class="pk" href="is-hayatinda-yapay-zeka.html" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; color: #ffffff; text-decoration: none; border-top: 4px solid #f0b43c; padding: 20px 24px 20px 0">
+<h3 style="margin: 0; font-size: 25px; line-height: 1.2">İş Hayatında Yapay Zekâ</h3>
+<p style="margin: 0; flex-grow: 1">Rapor, teklif ve e-postayı yapay zekâyla hazırlayın, verinizi koruyun.</p>
+<p style="margin: 0; color: #d5e0ec">Patronlar, yöneticiler ve ekipleri<br><strong style="color: #ffffff">5 oturum</strong></p>
+<span style="font-weight: 700; text-decoration: underline; text-underline-offset: 4px">Paketi inceleyin</span>
+</a>
+<a class="pk" href="kendi-isini-coz.html" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; color: #ffffff; text-decoration: none; border-top: 4px solid #f0b43c; padding: 20px 24px">
+<h3 style="margin: 0; font-size: 25px; line-height: 1.2">Kendi İşini Çöz</h3>
+<p style="margin: 0; flex-grow: 1">Her hafta tekrarladığınız bir işi küçük bir araca ya da otomasyona çevirin.</p>
+<p style="margin: 0; color: #d5e0ec">Ofis çalışanları ve esnaf<br><strong style="color: #ffffff">Yarım gün ya da 1 gün</strong></p>
+<span style="font-weight: 700; text-decoration: underline; text-underline-offset: 4px">Paketi inceleyin</span>
+</a>
+<a class="pk" href="fikirden-urune.html" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; color: #ffffff; text-decoration: none; border-top: 4px solid #f0b43c; padding: 20px 24px">
+<h3 style="margin: 0; font-size: 25px; line-height: 1.2">Fikirden Ürüne</h3>
+<p style="margin: 0; flex-grow: 1">Yazılım bilmeden, kendi fikrinizin ilk sürümünü adım adım yapın.</p>
+<p style="margin: 0; color: #d5e0ec">Kendi ürününü yapmak isteyenler<br><strong style="color: #ffffff">4 hafta</strong></p>
+<span style="font-weight: 700; text-decoration: underline; text-underline-offset: 4px">Paketi inceleyin</span>
+</a>
+</div>
+</div>
+</section>
+<section id="danismanlik">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 28px 60px">
+<div style="flex: 1 1 280px">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; color: #12355b">Danışmanlık</h2>
+<p style="margin: 0; max-width: 320px">Uygulamanız ya da sisteminiz hazırsa, bağımsız bir uzman gözüyle inceleriz.</p>
+</div>
+<div style="flex: 2 1 480px; min-width: 0">
+<a href="kod-degerlendirme.html" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; color: #1c2430; text-decoration: none; border-top: 1px solid #cfd8e3; padding: 18px 0"><span style="flex: 1 1 340px"><strong style="font-size: 21px; color: #1d5fa8; text-decoration: underline; text-underline-offset: 4px">Ürün ve Kod Değerlendirme</strong><br>Uygulamasını yapay zekâyla yapan kişiler ve küçük işletmeler</span><span style="flex: 0 1 180px">1 ya da 3 gün</span></a>
+<a href="mimari-degerlendirme.html" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; color: #1c2430; text-decoration: none; border-top: 1px solid #cfd8e3; border-bottom: 1px solid #cfd8e3; padding: 18px 0"><span style="flex: 1 1 340px"><strong style="font-size: 21px; color: #1d5fa8; text-decoration: underline; text-underline-offset: 4px">Mimari Değerlendirme</strong><br>Kurumlar, şirketler ve büyük ekipler</span><span style="flex: 0 1 180px">Birkaç gün ya da 2-3 hafta</span></a>
+</div>
+</div>
+</section>
+<section id="egitmenler" style="background: #f3f6fa">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px">
+<h2 style="margin: 0 0 28px; font-size: 28px; line-height: 1.2; color: #12355b">Eğitmenleriniz</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 56px">
+<article style="flex: 1 1 440px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px 26px; align-items: flex-start">
+<img src="images/ibrahim-yildiz.jpg" alt="İbrahim Yıldız" style="width: 180px; height: 220px; object-fit: cover; border-radius: 6px">
+<div style="flex: 1 1 240px; min-width: 0">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2; color: #12355b">İbrahim Yıldız</h3>
+<p style="margin: 2px 0 10px; font-weight: 600">Yazılım mimarı</p>
+<p style="margin: 0 0 12px">20 yılı aşkın süredir yazılım geliştiriyor. E-ticaret, ödeme, telekom ve sigorta sektörlerinde çalıştı. Think &amp; Solve’un kurucusu.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px; font-weight: 600"><a href="https://ibrahimyildiz.dev/tr/about/" style="padding: 8px 0">Hakkında</a><a href="https://linkedin.com/in/yildizib" style="padding: 8px 0">LinkedIn</a><a href="https://github.com/yildizib" style="padding: 8px 0">GitHub</a></div>
+</div>
+</article>
+<article style="flex: 1 1 440px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px 26px; align-items: flex-start">
+<div style="width: 180px; height: 220px; border-radius: 6px; background: #d9e3ef; color: #35506e; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 15px">Hasan’ın fotoğrafı</div>
+<div style="flex: 1 1 240px; min-width: 0">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2; color: #12355b">Hasan Tezgel</h3>
+<p style="margin: 2px 0 10px; font-weight: 600">Yapay zekâ eğitmeni ve danışmanı</p>
+<p style="margin: 0 0 12px">Fizik mühendisi, 1997’den beri internet teknolojilerinde. 2017’de HasNet’i ve Yapay Zekâ Akademi’yi kurdu.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px; font-weight: 600"><a href="https://hasan.tezgel.com/hakkimda/" style="padding: 8px 0">Hakkında</a><a href="https://www.linkedin.com/in/hasantezgel/" style="padding: 8px 0">LinkedIn</a></div>
+</div>
+</article>
+</div>
+<p style="margin: 36px 0 0; padding-top: 18px; border-top: 1px solid #cfd8e3; max-width: 760px"><strong>Geçmiş eğitimler ve etkinlikler:</strong> 2018 veri bilimi buluşmaları ve sonrasındaki uygulamalı kurslar.</p>
+</div>
+</section>
+<section>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start">
+<div id="iletisim" style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; color: #12355b">15 dakikada işinizi dinleyelim</h2>
+<p style="margin: 0 0 20px">Hangi paketin uyduğunu birlikte bulalım. Fiyat kapsama göre değişir, görüşmeden sonra teklif veririz.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:egitim@yapayzekaakademi.com.tr?subject=%C3%96n%20g%C3%B6r%C3%BC%C5%9Fme&amp;body=Sizi%20en%20%C3%A7ok%20yoran%20i%C5%9F%3A%0D%0A%0D%0A%C5%9Eirketiniz%20ya%20da%20mesle%C4%9Finiz%3A%0D%0A%0D%0ASize%20uygun%20g%C3%BCn%20ve%20saat%3A%0D%0A" style="background: #1d5fa8; color: #ffffff; border: 2px solid #1d5fa8; border-radius: 6px; padding: 9px 22px; font-weight: 600; text-decoration: none">E-posta gönderin</a>
+<a target="_blank" rel="noopener" href="https://forms.gle/1RmMqEYQk1VoGE9x5" style="background: #ffffff; color: #1d5fa8; border: 2px solid #1d5fa8; border-radius: 6px; padding: 9px 22px; font-weight: 600; text-decoration: none">Formu doldurun</a>
+</div>
+<p style="margin: 14px 0 0">egitim@yapayzekaakademi.com.tr</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0; font-size: 28px; line-height: 1.2; color: #12355b">Sık sorulanlar</h2>
+<details><summary>Teknik bilgi gerekiyor mu?</summary><p style="margin: 8px 0 0">Hayır. Kendi işinizi ya da fikrinizi anlatabilmeniz yeter.</p></details>
+<details><summary>Şirket verimizi yapay zekâya vermek zorunda mıyız?</summary><p style="margin: 8px 0 0">Hayır. Hassas bilgiyi ayırmayı ve maskelemeyi öğretiyoruz. Maskeleme riski azaltır, tek başına güvenliği garanti etmez.</p></details>
+<details><summary>Eğitimden sonra ne oluyor?</summary><p style="margin: 8px 0 0">Pakete göre 15 ya da 30 gün destek alırsınız.</p></details>
+</div>
+</div>
+</section>
+<footer style="background: #12355b; color: #ffffff">
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 36px">
+<div style="flex: 1 1 240px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 21 V4 H15 V21"></path><path d="M15 9 H20 V21"></path><path d="M3 21 H21"></path><path d="M8.5 8 H11.5 M8.5 12 H11.5 M8.5 16 H11.5"></path></svg><div style="min-width: 0"><strong>Yapay Zekâ Akademi</strong><br>HasNet Bilgi Teknolojileri Ltd. Şti.</div></div>
+<div style="flex: 1 1 190px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 4 H9 L11 9 L8.5 10.5 A11 11 0 0 0 13.5 15.5 L15 13 L20 15 V19 A2 2 0 0 1 18 21 A16 16 0 0 1 3 6 A2 2 0 0 1 5 4 Z"></path></svg><div style="min-width: 0"><strong>Telefon</strong><br><a href="tel:+908504304050" style="color: #ffffff">+90 850 430 40 50</a></div></div>
+<div style="flex: 1 1 270px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 6 H21 V18 H3 Z"></path><path d="M3 7 L12 13.5 L21 7"></path></svg><div style="min-width: 0"><strong>E-posta</strong><br><a href="mailto:egitim@yapayzekaakademi.com.tr" style="color: #ffffff; overflow-wrap: anywhere">egitim@yapayzekaakademi.com.tr</a></div></div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"></path><circle cx="12" cy="9.8" r="2.3"></circle></svg><div style="min-width: 0"><strong>Adres</strong><br>Valide-i Atik Mah. Nuhkuyusu Cad. No: 219/5, 34664 Üsküdar / İstanbul</div></div>
+</div>
+<p style="margin: 32px 0 0; padding-top: 16px; border-top: 1px solid #3d5c80; font-size: 14px; color: #d5e0ec"><a href="kvkk-ve-gizlilik.html" style="color: #ffffff">KVKK ve gizlilik</a></p>
+</div>
+</footer>
+</div>
+<script>
+(function(){
+  var i=0,n=3,mq=matchMedia('(prefers-reduced-motion: reduce)'),play=!mq.matches;
+  var img=document.querySelectorAll('[data-kare]'),cap=document.getElementById('kare-yazi'),t=document.getElementById('kare-dur'),ic=t.querySelector('path');
+  var c=['Etkinliklerimizden: birlikte, uygulayarak', 'Etkinliklerimizden: anlatım', 'Etkinliklerimizden: sınıf çalışması'];
+  function ciz(){for(var k=0;k<n;k++){img[k].style.opacity=k===i?1:0;img[k].setAttribute('aria-hidden',k===i?'false':'true');}
+    cap.textContent=c[i];t.setAttribute('aria-label',play?'Geçişi durdur':'Geçişi başlat');
+    ic.setAttribute('d',play?'M5 4 H8.5 V16 H5 Z M11.5 4 H15 V16 H11.5 Z':'M6 3.5 L16 10 L6 16.5 Z');}
+  function git(d){i=(i+d+n)%n;play=false;ciz();}
+  document.getElementById('kare-geri').onclick=function(){git(-1);};
+  document.getElementById('kare-ileri').onclick=function(){git(1);};
+  t.onclick=function(){play=!play;ciz();};
+  setInterval(function(){if(play){i=(i+1)%n;ciz();}},6000);ciz();
+})();
+</script>
+</body>
+</html>
