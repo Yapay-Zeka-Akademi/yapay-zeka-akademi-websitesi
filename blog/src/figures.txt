@@ -1,0 +1,20 @@
+1|Depo notu;Cuma bilgi;Teslim belirsiz|Warehouse;Friday update;Delivery open
+2|Toplantı;Karar;Sorumlu;Teslim|Meeting;Decision;Owner;Delivery
+3|Nisan;Mayıs|April;May
+4|Ham kayıt;Ayıklama;Örnek olay|Raw note;Redaction;Sample case
+5|12 raf;800 TL;9.600 TL|12 shelves;800 TRY;9,600 TRY
+6|Önce;Sonra|Before;After
+7|A şubesi;B şubesi;C şubesi|Branch A;Branch B;Branch C
+8|12 ek;1 kopya;11 belge|12 files;1 duplicate;11 invoices
+9|Mesaj;Öneri;İnsan onayı|Message;Suggestion;Approval
+10|Talep;Depo;Bildirim|Request;Warehouse;Notice
+11|Brüt;Bakım;Düzeltme;Net|Gross;Upkeep;Edits;Net
+12|10.00 boş;Tek onay;10.00 dolu|10:00 free;Confirmed;10:00 full
+13|İptal;Saat açıldı;Rapor +1|Cancel;Slot free;Report +1
+14|Fikir;Geliştirme;Güvenlik;Yayın|Idea;Build;Security;Release
+15|100 kayıt;500 kayıt;1.000 kayıt|100 bookings;500 bookings;1,000 bookings
+16|Deneyim;Veri;Operasyon|Journey;Data;Operations
+17|Sepet;Ödeme;Fatura|Cart;Checkout;Invoice
+18|Hesaplar;Dışa aktarım;Geri yükleme|Accounts;Export;Restore
+19|300 saniye;20 saniye|300 seconds;20 seconds
+20|Onay;Adres verisi;Kod|Approval;Addresses;Code

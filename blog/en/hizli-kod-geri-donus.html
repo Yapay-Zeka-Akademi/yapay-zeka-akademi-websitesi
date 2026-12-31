@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>If a Release Goes Wrong, Is Reverting the Code Enough? | Yapay Zekâ Akademi</title>
+<meta name="description" content="A customer skips two months. The previous version understands only one. Will a rollback accidentally release June’s parcel?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/hizli-kod-geri-donus.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="If a Release Goes Wrong, Is Reverting the Code Enough?">
+<meta property="og:description" content="A customer skips two months. The previous version understands only one. Will a rollback accidentally release June’s parcel?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/hizli-kod-geri-donus.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/hizli-kod-geri-donus.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/hizli-kod-geri-donus.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/hizli-kod-geri-donus.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "If a Release Goes Wrong, Is Reverting the Code Enough?", "description": "A customer skips two months. The previous version understands only one. Will a rollback accidentally release June’s parcel?", "author": {"@type": "Person", "name": "İbrahim Yıldız"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/hizli-kod-geri-donus.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/hizli-kod-geri-donus.html">TR</a></nav></div></header>
+<main><article style="--accent:#205471">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Behind Rapid AI Development</nav>
+<h1>If a Release Goes Wrong, Is Reverting the Code Enough?</h1>
+<p class="lead">A customer skips two months. The previous version understands only one. Will a rollback accidentally release June’s parcel?</p>
+<p>İbrahim Yıldız · Yapay Zekâ Akademi · <span class="cat">Behind Rapid AI Development</span> · 2 min read · Part 5/5</p>
+<details class="series"><summary>Kıyı Coffee · Part 5/5 · All parts</summary><ol><li><a href="hizli-kod-kalite.html">AI Wrote the Feature Overnight. Why Does It Make the Same Decision Three Times?</a></li><li><a href="hizli-kod-test.html">The AI-Written Tests Pass. Why Does the Wrong Parcel Still Ship?</a></li><li><a href="hizli-kod-guven.html">Is Hiding a Button Enough to Control Access?</a></li><li><a href="hizli-kod-bakim.html">Who Can Change AI-Written Code Six Months Later?</a></li><li><strong aria-current="page">If a Release Goes Wrong, Is Reverting the Code Enough?</strong></li></ol></details>
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Kıyı Coffee · Part 5/5 · New record → Compatibility → Release"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Kıyı Coffee · Part 5/5</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#205471"/><path d="M-20 -27H20V27H-20Z M-10 -12H10 M-10 0H10 M-10 12H2" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">New record</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#205471" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M-21 -6A22 22 0 0 1 18 -13L22 -6H6 M21 6A22 22 0 0 1 -18 13L-22 6H-6" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Compatibility</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#205471" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#205471"/><path d="M-21 1L-6 16L23 -16" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Release</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">A rollback story</a></li><li><a href="#s2">Pause new requests first</a></li><li><a href="#s3">What follows a limited release?</a></li></ol></aside>
+<h2 id="s1">A rollback story</h2>
+<p>Kıyı Coffee trials two-month pauses with one shop. Packing slows that afternoon. The team proposes restoring the previous version. Three customers used the new option this morning. Replacing program files will not undo their decisions.</p>
+<p>Ask how the older app reads new records. If it sees only May, a June parcel may reappear. Rehearse reading new sample records with the older release before rollout.</p>
+<div class="table"><table><tr><th>Scenario</th><th>May</th><th>June</th><th>July</th></tr><tr><td>Standard</td><td>Send</td><td>Send</td><td>Send</td></tr><tr><td>One month</td><td>Skip</td><td>Send</td><td>Send</td></tr><tr><td>Two months</td><td>Skip</td><td>Skip</td><td>Send</td></tr></table></div>
+<h2 id="s2">Pause new requests first</h2>
+<p>If the option can be disabled, pause further requests. Isolate existing two-month choices and hold affected parcels for authorized review. If the old release cannot interpret them, a compatible correction may be safer. Decide from rehearsal evidence.</p>
+<p>A backup from last night might lack ordinary orders alongside those three requests. Restore separately and compare the missing interval before considering any change to live data.</p>
+<h2 id="s3">What follows a limited release?</h2>
+<p>Hold expansion if even one of twenty sample shipments is wrong. Compare latency to the previous release and investigate concurrent traffic changes. Verify the customer view, saved preference and packing slip agree at closing.</p>
+<blockquote>Plan a rollback rehearsal for two example releases. List records to preserve, who holds dispatch and evidence needed for expansion. Leave unknowns open.</blockquote>
+<p>The series began with a button behaving differently in three places. Its handover now includes a shared rule, test cases, a role matrix, maintenance notes and a rollback rehearsal. Trace one order through all five when accepting your next feature.</p>
+<section class="case"><small>Your turn</small><h3>The old homepage is fast. Finished?</h3><details><summary>Show answer</summary><p>Verify the two-month record still blocks June and permits July.</p></details></section><nav class="sequence"><a href="hizli-kod-bakim.html"><b>← Previous part</b><br>Who Can Change AI-Written Code Six Months Later?</a></nav>
+<p>Further reading · <a href="https://sre.google/workbook/canarying-releases/">Google SRE · Canarying Releases</a></p>
+<section class="cta"><small>Related consulting</small><h2>Product and Code Review</h2><a href="../../en/kod-degerlendirme.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="yayin-kontrolu.html">15 Checks Before You Launch Your First App →</a></p><p><a href="yapay-zeka-yatirimi.html">How I Evaluate a Company’s AI Investment →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Faturaları Otomatik Olarak Excel’e Aktarma Rehberi | Yapay Zekâ Akademi</title>
+<meta name="description" content="On iki e-postadan on iki fatura çıktı. İki ek aynı faturaysa ve bir faturanın iki sayfası varsa tablonuz kaç satır olmalı?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PDF Faturaları Otomatik Olarak Excel’e Aktarma Rehberi">
+<meta property="og:description" content="On iki e-postadan on iki fatura çıktı. İki ek aynı faturaysa ve bir faturanın iki sayfası varsa tablonuz kaç satır olmalı?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/pdf-excel.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PDF Faturaları Otomatik Olarak Excel’e Aktarma Rehberi", "description": "On iki e-postadan on iki fatura çıktı. İki ek aynı faturaysa ve bir faturanın iki sayfası varsa tablonuz kaç satır olmalı?", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "tr", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../index.html#paketler">Eğitimler</a><a href="../../index.html#danismanlik">Danışmanlık</a><a href="index.html">Blog</a><a href="../../index.html#iletisim">İletişim</a><a class="language" lang="en" hreflang="en" href="../en/pdf-excel.html">EN</a></nav></div></header>
+<main><article style="--accent:#146449">
+<nav class="crumb"><a href="../../index.html">Ana sayfa</a> / <a href="index.html">Blog</a> / Kendi İşini Çöz</nav>
+<h1>PDF Faturaları Otomatik Olarak Excel’e Aktarma Rehberi</h1>
+<p class="lead">On iki e-postadan on iki fatura çıktı. İki ek aynı faturaysa ve bir faturanın iki sayfası varsa tablonuz kaç satır olmalı?</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Kendi İşini Çöz</span> · 4 dk okuma</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Örnek akış · 12 ek → 1 kopya → 11 belge"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Örnek akış</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#146449"/><path d="M-25 -17H25V17H-25Z M-25 -17L0 3L25 -17" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">12 ek</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#146449" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M-24 -20H24L5 1V20L-5 24V1Z" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">1 kopya</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#146449" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#146449"/><path d="M-20 -27H20V27H-20Z M-10 -12H10 M-10 0H10 M-10 12H2" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">11 belge</text></g></svg></figure>
+<aside><strong>Bu yazıda</strong><ol><li><a href="#s1">Bir satırın anlamını seçin</a></li><li><a href="#s2">PDF’nin yapısına göre ilerleyin</a></li><li><a href="#s3">İkinci kez okumayı kolaylaştırın</a></li><li><a href="#s4">Fatura kuyruğunda üç şüpheli kayıt</a></li><li><a href="#s5">Satır ortadan bölündüğünde</a></li><li><a href="#s6">Kendi örneğiniz için çalışma notu</a></li></ol></aside>
+<h2 id="s1">Bir satırın anlamını seçin</h2>
+<p>Bu örnekte bir satır tek bir faturayı temsil ediyor. İki kopyadan biri ayrıldığında on bir belge kalır. İki sayfalı belgedeki ürünler için satın alma analizi yapacaksanız onları başka bir tabloda tutun. Her ürün satırına fatura toplamını yazarsanız üç kalemli belgenin tutarı üç kez toplanır.</p>
+<p>Önce temsili üç dosya seçin. Birinde metin seçilebilsin, biri taranmış görüntü olsun, üçüncüde genel toplam ikinci sayfada yer alsın. Bilgileri elle okuyup bir cevap anahtarı hazırlayın. Taramada okunmayan rakamı tahmin etmek yerine belirsiz olarak işaretleyin.</p>
+<h2 id="s2">PDF’nin yapısına göre ilerleyin</h2>
+<p>Power Query PDF bağlayıcısı bulunan Excel’de PDF’den veri almayı seçin. Önizlemede bulunan tabloları kontrol edin. Tarih ve belge numarası başlıkta, toplam ayrı bir sayfada olabilir. Bir ürün tablosunun son satırını doğrudan ödenecek tutar kabul etmeyin.</p>
+<p>Görüntüden oluşan belgelerde önce izin verilen bir metin tanıma aracıyla deneme yapın. Çıktıyı aynı sütunlara dönüştürün. Bir tedarikçinin düzeniyle çalıştığını gördüğünüz dönüşümü yalnızca aynı yapıya sahip dosyalara uygulayın. Yeni düzenleri inceleme sayfasına yönlendirin.</p>
+<blockquote>Bu örnek metinden tedarikçi kodu, belge numarası, tarih, para birimi ve ödenecek tutarı çıkar. Her alanın yanına kaynak satırı koy. Eksik alanı boş bırak. Ara toplam ve ödenecek tutar farklıysa ikisini ayrı göster.</blockquote>
+<h2 id="s3">İkinci kez okumayı kolaylaştırın</h2>
+<div class="table"><table><tr><th>Kaynak</th><th>Belge</th><th>Karar</th></tr><tr><td>ek1</td><td>A 0042</td><td>İlk kayıt</td></tr><tr><td>ek2</td><td>A 0042</td><td>Kopya adayı</td></tr><tr><td>ek3</td><td>B 0042</td><td>Başka tedarikçi</td></tr><tr><td>ek4</td><td>C 0091</td><td>Para birimi eksik</td></tr></table></div>
+<p>Tedarikçiyle belge numarasını birlikte karşılaştırın. Numara dönemsel olarak sıfırlanıyorsa yılı da inceleyin. Aynı anahtarla farklı tutarlar gelirse iki belgeyi de saklayıp kontrol isteyin. Para birimlerini ayrı toplayın. Tutarı kaynak belgeyle doğrulamadan ödeme adımına geçmeyin.</p>
+<h2 id="s4">Fatura kuyruğunda üç şüpheli kayıt</h2>
+<p>Örnek aktarım tamamlandı. Tablonuzda aynı görünen iki numara, tutarsız bir toplam ve tarihsiz bir ek kaldı. Kaynak görüntü ile çıkarılan değeri yan yana açtığınızı varsayın.</p>
+<p>Aşağıdaki her örnekte önce elinizdeki bilgiyi okuyun. İki seçenekten birini seçip gerekçenizi bir cümlede yazın. Ardından çözümü açın. Farklı bir cevap verdiyseniz kararınızı değiştirecek en küçük ek bilgiyi not edin.</p>
+<section class="case"><small>Örnek 1 / 3</small><h3>Bir belgede O17, diğerinde 017 yazıyor.</h3>
+<ol type="A"><li>İki numarayı kaynakta büyütüp belge düzenini doğrularım.</li><li>Bütün O harflerini sıfıra çeviririm.</li></ol>
+<details><summary>Çözümü incele</summary><p><strong>A · İki numarayı kaynakta büyütüp belge düzenini doğrularım.</strong></p><p>Bazı kodlar harf içerir. Toplu düzeltme iki ayrı belgeyi tek faturaymış gibi gösterebilir. Orijinal metni ayrı alanda koruyun.</p></details></section>
+<section class="case"><small>Örnek 2 / 3</small><h3>İki sayfada da 800 TL devir satırı var.</h3>
+<ol type="A"><li>İkisini toplayıp 1.600 TL yazarım.</li><li>Devreden tutarı son toplamla karşılaştırırım.</li></ol>
+<details><summary>Çözümü incele</summary><p><strong>B · Devreden tutarı son toplamla karşılaştırırım.</strong></p><p>İkinci sayfa birincinin kapanışını tekrar ediyor olabilir. Belgenin ara toplamını, indirimi ve kesin tutarını ayrı okuyun.</p></details></section>
+<section class="case"><small>Örnek 3 / 3</small><h3>Belgede tarih okunmuyor, e-posta dün gelmiş.</h3>
+<ol type="A"><li>Teslim alınma tarihini ayrı yazar, belge tarihini bekletirim.</li><li>Dünün tarihini belge tarihi yaparım.</li></ol>
+<details><summary>Çözümü incele</summary><p><strong>A · Teslim alınma tarihini ayrı yazar, belge tarihini bekletirim.</strong></p><p>E-posta iletim zamanı belge düzenleme zamanını göstermez. Okunabilir bir kopya gelene kadar kesin tarih gerektiren listeleri güncellemeyin.</p></details></section>
+<h2 id="s5">Satır ortadan bölündüğünde</h2>
+<p>PDF önizlemesinde ilk satırda “Metal çalışma”, ikinci satırda “masası” yazıyor. Miktar ve fiyat yalnız ilk satırda. İkinci satırı boş tutarlı ürün diye ayırırsanız ürün adı yarım kalır. Her boş fiyatı önceki satıra eklediğinizde ise araya giren açıklama ve sayfa başlıklarını da ürüne katabilirsiniz. Önce belge görüntüsünde iki satırın hizasını kontrol edin.</p>
+<p>Aynı tedarikçiden üç belge daha açın. Ürün kodu, sıra numarası ve miktarın hangi satırlarda birlikte göründüğünü not edin. Açıklama uzantısı olduğunu doğruladığınız parçaları örnek kopyada birleştirin. İlk belgedeki ürün sayısını ve sayfa sonuna denk gelen son ürünü tekrar okuyun. Tabloda tutarların eşit çıkması ürün adlarının doğru aktarıldığını göstermez. İleride ürüne göre rapor alacaksanız isimleri ayrıca doğrulayın.</p>
+<h2 id="s6">Kendi örneğiniz için çalışma notu</h2>
+<p>Aşağıdaki üç satırı kendi işinizden bir örnekle yeniden yazın: işi sınırlandırın, yanlış bir kararın en yakın sonucunu belirtin ve gerçekten açıp bakabileceğiniz kaydı seçin.</p>
+<dl><dt>İncelenen konu</dt><dd>iki sayfaya yayılan fatura satırları</dd><dt>Kaçınmak istediğimiz sonuç</dt><dd>devreden tutarın ikinci kez eklenmesi</dd><dt>Kontrol kaynağı</dt><dd>kaynak belgenin son sayfasındaki ödenecek tutar</dd></dl>
+<p>Ek okuma · <a href="https://learn.microsoft.com/en-us/power-query/connectors/pdf">Microsoft Learn · Power Query PDF</a></p>
+<section class="cta"><small>İlgili eğitim</small><h2>Kendi İşini Çöz</h2><a href="../../kendi-isini-coz.html">Ayrıntıları inceleyin →</a></section>
+<h2>İlgili yazılar</h2><p><a href="pazartesi-raporu.html">Her Pazartesi Hazırladığınız Excel Raporunu Nasıl Otomatikleştirirsiniz? →</a></p><p><a href="veri-paylasimi.html">Çalışanlarınız Yapay Zekâya Hangi Bilgileri Verebilir? →</a></p>
+<a href="index.html">← Tüm yazılar</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../kvkk-ve-gizlilik.html">KVKK ve gizlilik</a></div></footer>
+</body></html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why AI-Generated Code Can Work and Still Cause Trouble | Yapay Zekâ Akademi</title>
+<meta name="description" content="The cart is correct and the invoice is wrong. Trace a discount calculated in three places at a fictional shop.">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/calisan-kod.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why AI-Generated Code Can Work and Still Cause Trouble">
+<meta property="og:description" content="The cart is correct and the invoice is wrong. Trace a discount calculated in three places at a fictional shop.">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/calisan-kod.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/calisan-kod.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why AI-Generated Code Can Work and Still Cause Trouble", "description": "The cart is correct and the invoice is wrong. Trace a discount calculated in three places at a fictional shop.", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/calisan-kod.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/calisan-kod.html">TR</a></nav></div></header>
+<main><article style="--accent:#953e26">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Product and Code Review</nav>
+<h1>Why AI-Generated Code Can Work and Still Cause Trouble</h1>
+<p class="lead">The cart is correct and the invoice is wrong. Trace a discount calculated in three places at a fictional shop.</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Product and Code Review</span> · 4 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Before and after discount · Cart 1000 TL → Checkout 900 TL → Invoice 1000 TL"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Before and after discount</text><text x="32" y="111">Cart</text><rect x="200" y="90" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="90" width="265.0" height="28" fill="#953e26" rx="5"/><text x="606" y="111" text-anchor="end">1000 TL</text><text x="32" y="171">Checkout</text><rect x="200" y="150" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="150" width="238.5" height="28" fill="#dd9623" rx="5"/><text x="606" y="171" text-anchor="end">900 TL</text><text x="32" y="231">Invoice</text><rect x="200" y="210" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="210" width="265.0" height="28" fill="#953e26" rx="5"/><text x="606" y="231" text-anchor="end">1000 TL</text></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">How one example misleads</a></li><li><a href="#s2">Before accepting a quick fix</a></li><li><a href="#s3">Read the review finding</a></li><li><a href="#s4">When a promotion changes</a></li><li><a href="#s5">What to request in a review meeting</a></li><li><a href="#s6">Measure the effect on earlier orders</a></li><li><a href="#s7">A worksheet for your example</a></li></ol></aside>
+<h2 id="s1">How one example misleads</h2>
+<p>A shop discounts purchases of 1,000 lira or more by 100. The demo cart contains 1,200 and every view shows 1,100. A customer spends exactly 1,000 and sees 900 at checkout but 1,000 on the invoice.</p>
+<p>Read the promotion. “Over” differs from “at least”. Confirm the boundary with the business owner and calculate expected values independently. Try identical carts across views.</p>
+<div class="table"><table><tr><th>Cart</th><th>Expected</th><th>Checkout</th><th>Invoice</th></tr><tr><td>999</td><td>999</td><td>999</td><td>999</td></tr><tr><td>1,000</td><td>900</td><td>900</td><td>1,000</td></tr><tr><td>1,001</td><td>901</td><td>901</td><td>901</td></tr></table></div>
+<h2 id="s2">Before accepting a quick fix</h2>
+<p>Printing 900 whenever the invoice sees 1,000 may sound tempting. What happens when the promotion ends? Ask the reviewer to locate each discount decision. Independent decisions in cart, payment and invoicing can drift again next season.</p>
+<p>One improvement preserves the agreed amount, applicable rule and discount with the order. Opening an old invoice should keep the original price. Agree separately on the refund basis.</p>
+<h2 id="s3">Read the review finding</h2>
+<p>A useful finding is reproducible. “Complex code” says little about impact. “Orders at the threshold differ by 100 lira between payment and invoice” gives the owner a decision to make.</p>
+<p>Our review reports group findings under four headings: product and flow, structure, security and data, backup and upkeep. This finding belongs under structure because one decision is made in three places. A report ends with one of four recommendations: carry on, fix first, tidy the structure or choose another route. Here it would be “fix first”.</p>
+<blockquote>Review brief. Reproduce three examples in a test environment. Repeat with the promotion off. Show cart, checkout and invoice totals before and after the fix. Assess the impact on historical orders separately.</blockquote>
+<h2 id="s4">When a promotion changes</h2>
+<p>A shop changes three discount conditions. Explain each change with a sample cart before briefing a developer. Which number changes the expected total?</p>
+<p>Read each observation, choose an option and write down your reasoning before opening the answer. If you chose differently, identify the smallest piece of evidence that would change your mind.</p>
+<section class="case"><small>Case 1 / 3</small><h3>A 1,050 lira cart contains 100 in excluded items.</h3>
+<ol type="A"><li>The total passes the threshold so discount applies.</li><li>Eligible items total 950 and miss the threshold.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Eligible items total 950 and miss the threshold.</strong></p><p>Confirm the eligible subtotal and use consistent item classifications.</p></details></section>
+<section class="case"><small>Case 2 / 3</small><h3>The offer ended yesterday. Yesterday’s order opens today.</h3>
+<ol type="A"><li>Show the breakdown agreed at checkout.</li><li>Reprice using today’s rule.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Show the breakdown agreed at checkout.</strong></p><p>Repricing history can change an issued document. Test old and new orders separately.</p></details></section>
+<section class="case"><small>Case 3 / 3</small><h3>The customer returns one of two items.</h3>
+<ol type="A"><li>Assign the whole discount to the returned item.</li><li>Request the approved refund allocation rule.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Request the approved refund allocation rule.</strong></p><p>The balance may drop below the threshold. Have the owner specify the outcome numerically.</p></details></section>
+<h2 id="s5">What to request in a review meeting</h2>
+<p>Start a finding with the affected task. Choose a minimal reproducible example without customer data. Label screenshots with version and role. Record observations separately from possible explanations.</p>
+<p>Ask where else the issue could appear and how the team would detect a recurrence. One answer sets scope and the other protects the correction. Find another user of the same data beyond the first screen.</p>
+<p>Agree on evidence alongside effort. Pair the failing example with its corrected result and store both where your organization can reach them. Months later you can see what conditions informed the original decision.</p>
+<h2 id="s6">Measure the effect on earlier orders</h2>
+<p>Imagine forty orders of exactly a thousand lira. Ten predate the offer, five include excluded products and twenty-five are fully eligible. Cart value alone suggests forty suspect cases. Apply date and eligibility first, then match payment with invoice by order reference.</p>
+<p>Eight eligible orders differ by a hundred each. The discrepancy totals eight hundred. It does not establish an overcharge. Verify settlement, confirmed customer price and issued invoice independently. Route action through the responsible team. Preserve selection criteria so exclusions can be explained later.</p>
+<h2 id="s7">A worksheet for your example</h2>
+<p>Rewrite these three entries with an example from your own work: scope the task, name the immediate consequence of a bad decision and choose a record you can actually open.</p>
+<dl><dt>Subject</dt><dd>orders at the discount threshold</dd><dt>Outcome to avoid</dt><dd>treating a document mismatch as an overcharge</dd><dt>Verification source</dt><dd>order confirmation, settlement and invoice</dd></dl>
+
+<section class="cta"><small>Related consulting</small><h2>Product and Code Review</h2><a href="../../en/kod-degerlendirme.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="vibe-coding.html">What Is Vibe Coding and Where Does It Get Risky? →</a></p><p><a href="yeniden-yazmak.html">Should You Rewrite Your Software or Improve It Gradually? →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

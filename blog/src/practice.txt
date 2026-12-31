@@ -1,0 +1,300 @@
+@1
+Kargo takibinden servis yanıtına|From tracking to a service reply
+Bir müşteri paketi ulaşmadığı için ikinci kez yazdı. Elinizde üç kısa kayıt var. Hangilerinden müşteriye yeni bir söz vermeden yararlanabilirsiniz? Her kayıt farklı bir zamanda güncellendi. Son yazılanın her konuda en yetkili kayıt olduğunu varsaymayın.|A customer has written twice about a missing package. Three records were updated at different times. Which can you use without making a new promise? The latest writer may have authority over only one detail.
+Kurye yarın aramayı deneyecek.|The courier will try calling tomorrow.
+Paketiniz yarın teslim edilecek.|Your parcel will arrive tomorrow.
+Kurye yarın sizinle iletişime geçmeyi planlıyor.|The courier plans to contact you tomorrow.
+Aramayı denemek, müşteriye ulaşmak ve paketi teslim etmek üç ayrı olay. Kaynak ilkini destekliyor. Diğer ikisi için dağıtım kaydı bekleyin.|An attempted call, a successful call and delivery are distinct events. Wait for dispatch evidence for the latter two.
+Stok ekranında iki ürün ayrıldı.|Two items have been reserved in stock.
+İki ürününüz de yola çıktı.|Both items have shipped.
+İki ürününüz sizin için ayrıldı.|Two items are reserved for you.
+Depoda ayrılan ürünün kargoya verilmesi için ayrı bir işlem gerekir. Sevk numarasının oluşup oluşmadığını kontrol edin.|Reservation precedes dispatch. Look for a shipping record.
+Yönetici görüşü bekleniyor.|Awaiting manager review.
+Kargo ücretinizi iade edeceğiz.|We will refund shipping.
+Ücretle ilgili talebiniz inceleniyor.|Your request about shipping costs is under review.
+Bir şikâyeti kapatmak için iyi niyetli bir söz vermek, yetki dışı bir taahhüt doğurabilir. İade kararını onaylayan kişi ve tutar belli olana kadar sonucu açık bırakın.|A well-meant gesture can exceed your authority. Wait for an approved amount and decision maker.
+@2
+Açılış toplantısından kalan üç not|Three notes from a launch meeting
+Bir mağaza açılışına iki gün kalmış. Toplantı başkanı aceleyle aldığı üç notu size verdi. Ekibe göndereceğiniz iş listesinde boş bir alan bırakmanın hangi durumda yararlı olduğunu deneyin.|A shop opens in two days. The chair hands you three hurried notes. Discover when an empty field makes the action list more useful.
+Deniz geçen yıl afişleri hazırlamıştı.|Deniz prepared last year’s posters.
+Afişleri Deniz hazırlayacak.|Deniz will prepare the posters.
+Bu yıl afişleri kim üstleniyor?|Who is handling the posters this year?
+Geçmiş görevden yeni sorumluluk çıkarılamaz. Deniz bu işin geçen yıl kaç gün sürdüğünü söyleyebilir. Hazırlığı bu yıl üstlenmesi ayrıca konuşulmalı.|Prior experience can inform estimates. A new assignment needs agreement.
+Matbaa salıya kadar dosya istiyor.|The printer needs artwork by Tuesday.
+Afişler salı teslim edilecek.|The posters arrive Tuesday.
+Baskı dosyasının son gönderim günü salı.|Artwork is due at the printer Tuesday.
+Girdi ve çıktı teslimi karıştı. Açılış tarihine yetişip yetişmeyeceğinizi anlayabilmek için baskı süresini ve teslimat yöntemini öğrenin.|The deadline concerns the input. Ask about production time and delivery before assuming the posters will arrive.
+Can ölçüleri akşam paylaşacak.|Can will share dimensions this evening.
+Can afişi akşam onaylayacak.|Can will approve the poster tonight.
+Can akşam ölçü bilgisini iletecek.|Can will send the measurements this evening.
+Ölçü vermek tasarımı onaylamaktan farklı bir sorumluluk. Can’a nerede paylaşacağını sorarsanız dosyayı bekleyen tasarımcıya da yardım etmiş olursunuz.|Providing dimensions and approving artwork require different authority. Ask where the designer can find the file.
+@3
+Bir kampanyanın gerçek sonucu|Reading a campaign result
+Aylık raporda yeşil oklarla gösterilen üç başarı cümlesini yönetim sunumuna aktaracaksınız. Notları ayrı ayrı inceleyin. Sonunda hangi ifadenin yanında karşılaştırma için ek bir dönem gerektiğini işaretleyin.|Three claims marked with green arrows are headed for a management slide. Read the notes separately. Decide where another period is needed for comparison.
+Ziyaret 2.000’den 4.000’e çıktı. Sipariş 100’den 140’a yükseldi.|Visits rose from 2,000 to 4,000 and orders from 100 to 140.
+Ziyaretçilerin satın alma oranı arttı.|Purchase conversion improved.
+Sipariş sayısı arttı, sipariş başına gereken ziyaret sayısı da yükseldi.|Orders grew, as did visits needed per order.
+Siparişleri ziyarete bölün. Yüzde beşten yüzde üç buçuğa düşüş görürsünüz. Daha çok sipariş gelmesi kapasite için önemli, dönüşüm için sonuç farklı.|Orders per visit fell from five to three and a half percent. Volume and conversion answer different questions.
+Kampanya haftası yedi, önceki ölçüm beş gün.|The campaign covers seven days and the baseline five.
+Haftalık gelir yüzde yirmi arttı, kampanya başarılı.|Revenue rose twenty percent. The campaign worked.
+Gün sayıları farklı. Aynı günleri yeniden karşılaştıralım.|The periods differ. Compare equivalent days.
+Hafta sonu tek başına sonucu değiştirebilir. Günlük ortalamayı çıkarın ve mümkünse aynı gün bileşimine sahip bir dönem seçin.|Weekends can dominate the result. Calculate daily averages and match weekdays.
+İadenin gerekçesi on kayıttan dördünde boş.|Four out of ten return reasons are missing.
+Müşterilerin çoğu beden nedeniyle iade etti.|Most customers returned items because of size.
+Gerekçesi bilinmeyen dört iade var.|Four returns have no stated reason.
+Bilinen altı kaydın dördü beden olsa bile toplam on içinde kesin çoğunluk gösteremezsiniz. Eksik veriyi ayrı grup halinde gösterin.|Even four size issues among six known reasons cannot establish a majority of ten. Show unknowns separately.
+@4
+Paylaşıma hazırlanan üç dosya|Three files before sharing
+Bir ekip eğitiminde gerçek iş akışınızı göstermek istiyorsunuz. Ekrana yansıtmayı düşündüğünüz örnekleri inceleyin. Her biri için aynı öğrenme hedefini kurgusal verilerle elde etmenin bir yolunu bulun.|You want to demonstrate a workflow in training. Review the examples you might project. Find a way to teach the same skill with fictional details.
+Örnek teklifin altında önceki müşterinin yazışması var.|A sample quote has a past customer thread below it.
+Adı kapatıp e-postayı olduğu gibi kullanırım.|Cover the name and reuse the thread.
+Boş bir belgede iki satırlık temsili talep oluştururum.|Write a fictional two-line request in a clean file.
+Yanıtlardaki imzalar ve ek dosya adları kişiyi tanıtabilir. Örnekte yalnızca ihtiyaç ve teslimat sırası yeterliyse bunları baştan yazmak daha kolaydır.|Signatures and attachment names may identify the sender. Recreate the need and delivery sequence alone.
+Satış tablosundaki müşteri adları kodlu. Bir satırda özel indirim notu var.|Customer names are coded. One row contains a special discount note.
+Kodlu olduğu için bütün dosyayı aktarırım.|Upload the coded workbook.
+Sütun yapısını koruyup yeni örnek değerler yazarım.|Keep the column structure and create fresh values.
+Not alanı şirketin ticari koşullarını içerebilir. Toplam almayı öğretmek için gerçek indirim oranları gerekmiyor.|Notes can expose business terms. Teaching totals requires no actual discounts.
+Destek ekranındaki örnek mesaj temizlendi. Yan panelde açık talepler var.|A sample message was cleared. The sidebar shows open cases.
+Mesajı temizledim, ekranı paylaşabilirim.|The message is clean so the screen is ready.
+Sadece örnek kaydın olduğu deneme görünümünü kullanırım.|Use a demo view containing only the sample.
+Deneme öncesi bildirimi, sekme başlığını ve arama önerilerini de kontrol edin. Dinleyici sizin baktığınız alanın dışını da görür.|Check notifications, tab titles and suggestions. Viewers see more than the area you focus on.
+@5
+Bir teklifteki üç pazarlık noktası|Three points to negotiate in a quote
+Bir eğitim salonuna masa satıyorsunuz. Alıcı aynı gün yenilenmiş bir teklif bekliyor. Sözlü görüşmeden kalan notları sırayla işleyin. Fiyat tablosunda eksik bilgiyi sıfır yazarak kapatmanın etkisini düşünün.|You are selling tables to a training venue. The buyer wants a revised proposal today. Review the call notes and consider what a zero in an incomplete price table would imply.
+Nakliye ücreti teslimat katına bağlı.|Shipping depends on the floor.
+Nakliye bedeli 0 TL.|Shipping costs zero.
+Nakliye için kat ve asansör bilgisini bekliyoruz.|We need floor and elevator details to quote delivery.
+Sıfır, fiyat listesinde ücretsiz hizmet algısı yaratır. Hesabı etkileyen eksik bilgiyi sorun ve teklif sürümünde kalemi açık bırakın.|Zero reads as free. Ask for the missing input and mark the line pending.
+Alıcı on masa için indirim sordu.|The buyer asked about a ten-table discount.
+Onuncu masa bedelsizdir.|The tenth table is free.
+On adet için indirim talebinizi satış ekibimize ilettik.|Your volume discount request is with sales.
+Bu cümleyi ancak talebi gerçekten ilettiyseniz kullanın. Henüz işlem yapılmadıysa “İndirim talebinizi aldık” demek yeterli.|Only use this after forwarding the request. Otherwise acknowledge receipt.
+Üretim onaydan sonra beş iş günü sürüyor.|Production takes five business days after approval.
+Beş gün içinde adresinizde.|Delivered within five days.
+Onayınızı izleyen beş iş günü üretime ayrılacak.|Allow five business days for production after approval.
+Başlangıç olayını ve sürenin hangi işi kapsadığını koruyun. Müşteri açılış tarihine yetişmek istiyorsa sevkiyat için ayrıca plan çıkarın.|Preserve the trigger and the scope of the duration. Plan transit separately for an opening deadline.
+@6
+Aynı tasarrufu iki kez saymayın|Avoid counting one saving twice
+Müşteri hizmetleri sorumlusu ay sonu için bir verimlilik notu yazıyor. Aşağıdaki kayıtlar farklı iş günlerinden. Her gün için aktif insan emeğini ve müşterinin beklediği toplam süreyi ayırın.|A service lead is preparing a productivity note. The following entries come from different days. Separate staff effort from customer waiting time.
+Taslak beş dakika sürdü. Müdür on dakika kontrol etti.|Drafting took five minutes and manager review took ten.
+İş beş dakikada tamamlandı.|The job took five minutes.
+Toplam on beş dakika insan emeği kullanıldı.|Total staff effort was fifteen minutes.
+İkinci kişinin işi başka bir bütçeden karşılanabilir ama kurumun emeğine dahildir. İki çalışan aynı anda çalışsa bile emek dakikaları toplanır.|Review may belong to another budget. Add labor minutes even when staff work concurrently.
+Model yanıtı iki dakika beklenirken çalışan başka talebi kapattı.|An employee closed another case during a two-minute wait.
+İki dakikayı iki kayda da aktif süre yazalım.|Charge two active minutes to each.
+Aktif süreyi yapılan işe, beklemeyi ilk talebe yazalım.|Assign effort to the second case and waiting to the first.
+Bekleme müşterinin deneyimini değiştirir, ama çalışanın zamanını iki kez kullandığı anlamına gelmez. İki ayrı ölçüm bu farkı görünür tutar.|Waiting affects the customer but does not double staff time. Track both measures.
+Hatalı bir yanıt ertesi gün yirmi dakika düzeltildi.|A wrong answer took twenty minutes to repair the next day.
+Dünkü rapor kapandı, bunu bugünün yeni işi sayalım.|Yesterday closed. Count a new task today.
+Düzeltmeyi ilk talebe bağlayıp bugünkü çalışma süresini de kaydedelim.|Link rework to the original case and record today’s effort.
+Takvim bazında iş yükünü ve talep bazında kaliteyi farklı raporlarda izleyebilirsiniz. Tek düzeltme, her iki görünümde farklı bir soruya yanıt verir.|Calendar workload and per-case quality answer different questions about the same correction.
+@7
+Şubeler farklı dosya gönderirse|When branches send different files
+Geçen hafta düzgün çalışan rapor bu pazartesi farklı sonuç verdi. Kaynak klasöründe üç değişiklik buldunuz. Hangisini otomatik olarak düzeltebilir, hangisini şubeye sormanız gerekir?|Last week’s working report changes this Monday. Three differences appear in the folder. Which can you fix and which require a call?
+A şubesinin sipariş kodu 0018 yerine 18 görünüyor.|Branch A shows order 18 instead of 0018.
+Başa her zaman iki sıfır eklerim.|Always prepend two zeros.
+Önce kaynağı ve kod uzunluğu kuralını kontrol ederim.|Check the source and code length rule first.
+Kod bazen beş haneliyse iki sıfır yanlış kayda götürür. Dönüşüm sırasında kaybolan karakterleri asıl dosyadan geri alın.|Codes may have five characters. Recover lost characters from the original.
+B şubesi satış sütununu ciro olarak değiştirmiş.|Branch B renamed sales to revenue.
+Başlığı eski adına çeviririm.|Rename the column back.
+İadelerin düşülüp düşülmediğini sorarım.|Ask whether returns are deducted.
+Anlam değişmişse başlığı düzeltmek hatayı gizler. Aynı işlemden bir satırı iki haftanın hesap kuralıyla karşılaştırın.|Renaming can hide a definition change. Compare one transaction under both rules.
+C şubesinin cuma ve cuma-son adlı iki dosyası var.|Branch C sent Friday and Friday-final.
+İkisini toplarım.|Sum both.
+Son dosyanın öncekinin yerini alıp almadığını teyit ederim.|Confirm whether the latter replaces the first.
+Son dosya yalnız eksik siparişleri içeriyor olabilir. Satır sayısını, ortak kodları ve kaynak sorumlusunun açıklamasını birlikte değerlendirin.|The last file might contain missing orders only. Check counts, shared IDs and the owner’s explanation.
+@8
+Fatura kuyruğunda üç şüpheli kayıt|Three invoices awaiting review
+Örnek aktarım tamamlandı. Tablonuzda aynı görünen iki numara, tutarsız bir toplam ve tarihsiz bir ek kaldı. Kaynak görüntü ile çıkarılan değeri yan yana açtığınızı varsayın.|An import leaves two similar identifiers, an inconsistent amount and an undated attachment. Imagine you have the original beside the extracted value.
+Bir belgede O17, diğerinde 017 yazıyor.|One file reads O17, another 017.
+Bütün O harflerini sıfıra çeviririm.|Replace every letter O with zero.
+İki numarayı kaynakta büyütüp belge düzenini doğrularım.|Zoom into both originals and confirm numbering.
+Bazı kodlar harf içerir. Toplu düzeltme iki ayrı belgeyi tek faturaymış gibi gösterebilir. Orijinal metni ayrı alanda koruyun.|Some identifiers contain letters. Bulk changes can merge distinct invoices. Retain the raw text.
+İki sayfada da 800 TL devir satırı var.|Both pages show an 800 lira carryover.
+İkisini toplayıp 1.600 TL yazarım.|Add both for 1,600.
+Devreden tutarı son toplamla karşılaştırırım.|Reconcile the carryover against the final total.
+İkinci sayfa birincinin kapanışını tekrar ediyor olabilir. Belgenin ara toplamını, indirimi ve kesin tutarını ayrı okuyun.|The second page may repeat the closing line. Separate subtotals, discounts and final amount.
+Belgede tarih okunmuyor, e-posta dün gelmiş.|The invoice date is unreadable. The email arrived yesterday.
+Dünün tarihini belge tarihi yaparım.|Use yesterday as the invoice date.
+Teslim alınma tarihini ayrı yazar, belge tarihini bekletirim.|Keep receipt date separate and request the issue date.
+E-posta iletim zamanı belge düzenleme zamanını göstermez. Okunabilir bir kopya gelene kadar kesin tarih gerektiren listeleri güncellemeyin.|Transmission time does not establish issue date. Hold date-dependent reporting until a readable copy arrives.
+@9
+Bir işletme üç fikir arasından nasıl seçer?|How one shop chooses between three ideas
+Aynı atölyenin hem satış masası hem deposu hem de servis ekibi yardım istiyor. İlk hafta tek çalışanın günde yirmi dakika ayırabildiğini düşünün. Hangisi bu süreye sığar?|Sales, storage and service all want help. One employee has twenty minutes a day in the first week. Which experiment fits?
+Her gün on benzer ürün sorusu geliyor.|Ten similar product questions arrive daily.
+Cevapları doğrudan göndermeye başlayalım.|Start sending replies automatically.
+En sık üç soru için kaynaklı taslak hazırlayalım.|Draft replies to the three common questions with sources.
+Katalog değişince eski bilgi geri dönebilir. Çalışan hangi katalog satırını kullandığını görürse denetim kolaylaşır.|An old catalog may resurface. Showing the exact source row speeds review.
+Depo sayımı ayda bir yapılıyor.|Inventory is counted monthly.
+İlk haftada tam otomatik sipariş başlatalım.|Launch automatic replenishment this week.
+Son sayımın kopyasıyla eksik stokları işaretleyelim.|Flag low stock in a copy of the last count.
+Bir haftada yeni sayım görmeyebilirsiniz. Geçen ayın gerçek siparişiyle öneriyi karşılaştırmak ilk fikir verir.|A week might contain no stocktake. Compare suggestions with last month’s actual order.
+Servis formlarında aynı arıza farklı yazılıyor.|Service forms describe one fault in different words.
+Tüm geçmiş kayıtları tek seferde değiştiririz.|Rewrite all historical records.
+On formu seçip teknisyenin etiketleriyle karşılaştırırız.|Compare ten suggested labels with the technician’s.
+Teknisyen iki ifadenin farklı parçalara ait olduğunu gösterebilir. Bu ayrım kaybolmadan yeni sınıf adlarını birlikte belirleyin.|The technician may distinguish parts that sound similar. Agree on labels before replacing anything.
+@10
+Bir siparişin üç farklı sonu|Three endings for one order
+S-48 numaralı örnek siparişi izleyin. Aşağıdaki durumlar birbirinden bağımsız üç deneme. Her birinde hangi işlemin zaten yapılmış olduğunu belirleyin ve yeniden çalıştırmanın sonucunu tahmin edin.|Follow sample order S-48 in three independent rehearsals. Identify completed work and predict what another attempt would do.
+Depoda D-18 işi açık, satış ekranında sonuç yok.|Warehouse job D-18 exists but sales has no result.
+Yeni depo işi açarım.|Open another warehouse job.
+D-18 ile S-48 arasındaki ilişkiyi doğrularım.|Check that D-18 belongs to S-48.
+Mevcut iş doğruysa bekleyen satış kaydına bu numarayı bağlamak yeterli olabilir. Yeni bir paket talep etmeyin.|If the job matches, link it to sales without requesting a new parcel.
+Paket çıktı, bildirim hizmeti yanıt vermedi.|The parcel left but messaging did not respond.
+Tüm siparişi yeniden çalıştırırım.|Rerun the whole order.
+Mesaj geçmişini ayrı kontrol ederim.|Check message history independently.
+Teslim edildi bilgisi geç gelebilir. Önce mesajın gerçekten eksik olup olmadığına bakın. Sevkiyat durumuna dokunmayın.|Delivery receipts can arrive late. Verify the missing message and leave shipping alone.
+Aynı isim ve adrese iki farklı sipariş numarası var.|Two orders share a name and address but have different references.
+İkinci siparişi silerim.|Delete the second order.
+İki talebin içeriğini ve onaylarını karşılaştırırım.|Compare both requests and confirmations.
+Müşteri ikinci bir ürün istemiş olabilir. Belirsizse sorumluya yönlendirin ve kararın gerekçesini her iki numarayla saklayın.|The customer may want another item. Escalate uncertainty and retain the decision against both references.
+@11
+Üç iş için geri dönüş hesabı|Payback for three tasks
+Bir ofis yöneticisi ayda dört saat ayırabiliyor. Bu zamanı hangi iyileştirmeye harcayacağını planlarken aşağıdaki varsayımları tek tek hesaplayın. Tüm süreler örnek amaçlıdır.|An office manager has four hours a month for improvements. Calculate the value of each example before committing that time.
+Seksen işlemde birer dakika kazanılıyor. Bakım doksan dakika.|Eighty cases save a minute each. Maintenance takes ninety minutes.
+Aylık seksen dakika tasarruf var.|We save eighty minutes monthly.
+Her ay on dakika fazla harcıyoruz.|We spend ten extra minutes each month.
+Bakımı hesaba kattığınızda süreç daha uzun. Sürdürmek için ölçülebilir bir kalite kazanımı gibi başka bir gerekçe gerekir.|Upkeep outweighs savings. Continuing would require a separate benefit such as measurable quality improvement.
+Otuz dosyanın beşi elle düzeltiliyor. Her düzeltme on dakika.|Five out of thirty files need ten minutes of correction each.
+Yirmi beşi doğruysa otomasyona geçelim.|Twenty-five successes justify rollout.
+Elli dakikalık düzeltmeyi eski süreyle karşılaştıralım.|Compare fifty minutes of rework with prior effort.
+Hatanın hangi dosya türünde toplandığını bulun. O türü en başta ayırmak kalan belgelerin değerini artırabilir.|Find the problematic file type. Routing it separately may improve the result.
+Ayda iki ödeme kararı yarımşar saat sürüyor.|Two monthly payment decisions take thirty minutes each.
+Bir saat kazanmak için onayı kaldıralım.|Remove approval to save an hour.
+Hazırlık ve onay sürelerini ayrı ölçelim.|Measure preparation and approval separately.
+Harcanan sürenin çoğu belge aramaksa önce belgeleri tek ekranda toplayın. Kararı yetkili kişi vermeye devam edebilir.|If locating evidence consumes most time, bring it together for the authorized decision maker.
+@12
+Randevu ekranında eksik kalan kurallar|Missing booking rules
+Kuaför ilk ekranı beğendi. Ertesi sabah çalışan defteri açınca üç özel durum hatırladı. Her biri için ekrandaki değişikliği tarif etmeden önce iş kuralını kendi kelimelerinizle yazın.|The stylist likes the screen. Next morning three exceptions come to mind. State each business rule before describing a visual change.
+Öğle arası 12.15’te başlıyor. Kesim otuz dakika.|Lunch begins at 12:15. A cut takes thirty minutes.
+12.00 başlangıcını açık bırakırım.|Offer noon.
+12.00 ile 12.30 aralığının tamamını kontrol ederim.|Check the full interval from noon to 12:30.
+Başlangıç uygun görünüyor ama son on beş dakika molayla çakışıyor. Hizmetin kapladığı zaman aralığını değerlendirin.|The start fits but the last fifteen minutes overlap lunch. Check the whole service.
+Müşteri yarınki randevusunu cuma gününe taşımak istiyor.|A customer wants to move tomorrow’s booking to Friday.
+Önce eski randevuyu iptal ederim.|Cancel the original first.
+Yeni yer kesinleşmeden eski kaydı kaybetmeyecek bir değişiklik isterim.|Preserve the current slot until the move can succeed.
+Yeni yer dolmuşsa müşteri iki randevudan da olabilir. Başarısız taşıma sonrasında ilk kaydın hâlâ durduğunu deneyin.|If Friday fills, the customer could lose both. Verify the original survives a failed move.
+Çalışan gelecek salı izinli.|The stylist is away next Tuesday.
+Bütün salı günlerini kapatırım.|Block every Tuesday.
+Yalnızca ilgili tarihi kapatıp var olan randevuları listelerim.|Block the date and list existing bookings.
+Tek seferlik izinle haftalık çalışma düzenini ayırın. Etkilenen müşterilere kimin ulaşacağını da belirleyin.|Separate an exception from weekly hours. Assign outreach to affected customers.
+@13
+Bir değişiklik talebini yeniden yazın|Rewrite a change request
+İlk taslakta kullanıcılar iptal düğmesini bulamıyor. Ürünü geliştiren araca göndereceğiniz üç isteği okuyun. Her isteğin hangi davranışı koruması gerektiğini belirleyin.|Users cannot find cancellation in the first draft. Read three requests and identify behavior each change should preserve.
+Sadece gelecekteki randevular iptal edilebiliyor.|Only upcoming bookings can be canceled.
+Her satıra iptal düğmesi ekle.|Add cancellation to every row.
+İptale uygun yaklaşan randevularda düğmeyi görünür yap.|Expose the button for eligible upcoming appointments.
+Geçmiş kayıtları açmanız raporu bozabilir. Kullanıcıya gösterilen seçenekle işlemi kabul eden kuralın uyumunu kontrol edin.|Changing history can distort reports. Align the visible action and the underlying rule.
+Müşteriler yanlışlıkla düğmeye dokunuyor.|Customers tap by accident.
+İptali kolaylaştırmak için soruları kaldır.|Remove every question to simplify cancellation.
+Tarih ve saati gösterip müşteriden son onayı al.|Show date and time before final confirmation.
+Kısalan akış yanlış işlemi de kolaylaştırabilir. İşlemden vazgeçildiğinde kaydın değişmeden durduğunu kontrol edin.|Fewer steps can make errors easier. Verify backing out leaves the record unchanged.
+Takvim yenilenince iptal edilen saat tekrar dolu görünüyor.|The canceled slot looks busy after refresh.
+O satırı ekrandan gizle.|Hide the row.
+Kaydın son durumunu yeniden okuyup takvimle karşılaştır.|Compare the saved state with the refreshed calendar.
+Görüntüdeki düzeltme kaynağı gizleyebilir. Kalıcı kayıt mı yanlış, takvimin okuduğu liste mi eski? İkisini ayrı inceleyin.|A visual patch may hide stale data. Check saved state and calendar freshness independently.
+@14
+İlk sürüme gelen üç yeni istek|Three requests during the first month
+İkinci haftanın sonunda çevrenizdekiler ürüne yeni özellikler öneriyor. İlk hedefi hatırlayın. Müşteri sizi aramadan boş saat bulup randevusunu tamamlayabiliyor mu? Her kararı bu soruya bağlayın.|At the end of week two suggestions arrive. Return to the goal of booking without a call. Connect each decision to it.
+İşletme sahibi sadakat puanı istiyor.|The owner wants loyalty points.
+Hemen puan bakiyesi ekranı yapalım.|Build a points balance now.
+Tekrar gelen müşterilerin ihtiyacını sonraki deneme için kaydedelim.|Record repeat-customer needs for another trial.
+İlk randevunun tamamlanıp tamamlanmadığını görmek için puan hesabı gerekmiyor. Puanlar ayrıca iptal ve kullanım kuralları getirir.|Points add expiration and cancellation rules before the first booking question is answered.
+Kullanıcı onaydan sonra saati göremiyor.|A user cannot see the confirmed time.
+Bunu tasarım işi diye erteleyelim.|Defer it as cosmetic.
+Onaylanan saati sonuç ekranında gösterelim.|Show the confirmed time on the result screen.
+Kullanıcı emin olamadığı için işletmeyi arıyorsa ilk amaç gerçekleşmemiştir. Bu küçük düzenlemeyi bir sonraki denemeden önce yapın.|A confirmation call defeats the trial. Fix it before testing again.
+Başka bir şube aynı sistemi kullanmak istiyor.|A second branch wants the app.
+İkinci takvimi hemen ekleyelim.|Add another calendar now.
+İkinci şubenin kurallarını kaydedip ilk denemeyi tek yerde sürdürelim.|Document its rules and keep the trial in one location.
+Çalışanların iki şube arasında geçiş yapması yeni çakışmalar doğurur. İlk şube sonuçlarını ayrı okuyabilmek karşılaştırmayı kolaylaştırır.|Staff may move between branches. An isolated baseline helps later comparisons.
+@15
+Bütçede üç değişiklik|Three changes to the budget
+Beş yüz kayıt ve emek dahil 2.100 TL aylık giderle başlayın. Aşağıdaki her denemede başa dönün. Değişikliklerin maliyetini üst üste eklemeden hesaplayın.|Start each trial at 500 bookings and 2,100 lira including labor. Reset before the next case to isolate each effect.
+Her rezervasyona bir ek mesaj gidiyor. Mesaj başına 0,50 TL.|Each booking adds a message costing 0.50 lira.
+Toplam gider 500 TL artar.|Expenses rise by 500.
+Yeni gider 2.350 TL olur.|New expenses total 2,350.
+Beş yüz mesaj yarım liradan 250 TL tutar. Kayıt başına yeni gideri kontrol etmek için toplamı tekrar beş yüze bölün. Sonuç 4,70 TL.|Five hundred messages add 250. Divide the total by 500 to get 4.70 per booking.
+Destek iki saat uzuyor. Saat başı 250 TL.|Support takes two extra hours at 250 per hour.
+Fatura değişmediği için maliyet aynı.|Unchanged invoice means unchanged cost.
+Emek dahil maliyet 2.600 TL olur.|Cost including labor rises to 2,600.
+Kasa hareketi ile zamanın değeri farklı kalemlerdir. Haftalık destek çizelgesi olmadan bu artışı görmeniz zorlaşır.|Cash and time are separate. A weekly log makes this increase visible.
+Yüz kişi gelmiyor ama mesajları gönderildi.|A hundred people miss their visit after reminders.
+Yalnızca gelenlerin mesajını hesaba katarım.|Count messages for attendees only.
+Tamamlanan ziyaret başına 5,25 TL ayırırım.|Allocate 5.25 lira per completed visit.
+Gerçekleşmeyen randevular da kaynak tüketti. Ziyaret başına hesabın paydasında dört yüz, gider toplamında ilk tutar kalır.|Missed bookings consumed resources. Divide unchanged costs by four hundred.
+@16
+Açılış sabahı karar masası|Launch morning decisions
+Küçük bir davetli grubuna açılmaya iki saat kaldı. Üç deneme sonucu geldi. Her birinde yayını durduracak bir durum var mı? Yanıtınızı bir bulgu ve bir sonraki kontrolle birlikte yazın.|Two hours before a small invited launch, three test results arrive. Decide whether each blocks release. Include evidence and a next check.
+Geri yüklenen takvimde son üç kayıt eksik.|The restored calendar lacks three recent entries.
+Dosya açıldığı için yedek başarılı.|The file opens, so recovery worked.
+Eksik kayıtların zamanını kabul edilen kayıp sınırıyla karşılaştırırım.|Compare their timestamps to the agreed recovery limit.
+İşletme hiçbir randevuyu kaybetmeyi kabul etmiyorsa üç eksik kayıt açılışı durdurur. Aradaki farkı nasıl geri kazanacağınızı gösterin.|If no loss is acceptable, three missing bookings block launch. Demonstrate how to recover the gap.
+Deneme hesabında başka müşterinin telefonu görünüyor.|A test account displays another customer’s phone.
+Numarayı ekranda küçültürüm.|Make the number smaller.
+Yayını bekletip erişim sorununu sorumluya aktarırım.|Pause release and escalate the access issue.
+Gereksiz bilgi kullanıcıya hiç ulaşmamalı. Teknik inceleme sonrası aynı rol denemesini temiz örnek verilerle tekrarlayın.|Unnecessary data should never reach the user. Repeat role checks after technical review.
+Başlıktaki bir kelime küçük telefonda alt satıra düşüyor.|One heading wraps on a small phone.
+Her görsel farkta yayını durdururum.|Block launch for every visual difference.
+İşlemin hâlâ okunabilir ve tamamlanabilir olduğunu sınarım.|Check readability and task completion.
+Düğme kayboluyorsa etki değişir. Metin okunuyor ve işlem tamamlanıyorsa görsel düzenlemeyi kayıt altına alıp açılıştan sonraya bırakabilirsiniz.|A hidden button changes the impact. A readable line break can enter the improvement queue.
+@17
+Kampanya kuralı değişince|When a promotion changes
+Bir mağaza indirim uygulamasına üç yeni koşul ekliyor. Her değişikliği yazılımcıya iletmeden önce bir örnek sepetle anlatın. Sayılardan birini değiştirdiğinizde beklenen tutar da değişiyor mu?|A shop changes three discount conditions. Explain each change with a sample cart before briefing a developer. Which number changes the expected total?
+1.050 TL sepetin 100 TL’si kampanya dışı.|A 1,050 lira cart contains 100 in excluded items.
+Toplam bin lirayı geçtiği için indirim vardır.|The total passes the threshold so discount applies.
+Uygun ürün tutarı 950 TL ise eşiğe erişilmez.|Eligible items total 950 and miss the threshold.
+Kampanyanın hangi alt toplam üzerinden çalıştığını kesinleştirin. İndirim dışı ürün göstergesi faturayla aynı kaynaktan gelmeli.|Confirm the eligible subtotal and use consistent item classifications.
+Kampanya dün bitti. Dünkü sipariş bugün görüntüleniyor.|The offer ended yesterday. Yesterday’s order opens today.
+Bugünkü kuralla fiyatı güncellerim.|Reprice using today’s rule.
+Onay anındaki fiyat dökümünü gösteririm.|Show the breakdown agreed at checkout.
+Tarihsel kayıtları yeniden hesaplamak müşteriyle paylaşılan belgeyi değiştirebilir. Yeni sipariş ile eski sipariş görüntüsünü ayrı sınayın.|Repricing history can change an issued document. Test old and new orders separately.
+Müşteri iki üründen birini iade ediyor.|The customer returns one of two items.
+İndirimin tamamını iade edilen ürüne yüklerim.|Assign the whole discount to the returned item.
+Onaylı iade ve indirim dağıtım kuralını isterim.|Request the approved refund allocation rule.
+İade sonrasında tutar eşik altında kalabilir. Yazılımın hangi kararı vermesini beklediğinizi iş sahibiyle sayısal örnek üzerinden netleştirin.|The balance may drop below the threshold. Have the owner specify the outcome numerically.
+@18
+Devir toplantısındaki üç sürpriz|Three surprises at handover
+Bir uygulamanın işletmesini yeni ekibe aktarıyorsunuz. Karşınızdaki ekip ekran paylaşımıyla üç başarı gösteriyor. Her biri için işletmenin uygulamayı bağımsız kullanabilmesi için hangi kanıtın hâlâ eksik olduğunu bulun.|A team demonstrates three successes on a handover call. Identify the missing evidence of independent operation in each case.
+Ajans alan adı panelini açtı.|The agency opened the domain panel.
+Kurum artık yenileme yapabilir.|The organization can renew it.
+Yetkili kurum çalışanının kendi hesabından erişimini teyit ederim.|Verify access through an authorized employee’s account.
+Bir başkasının paneli kullanabildiğini görmek yetki devrini kanıtlamaz. Yenileme uyarılarının nereye gittiğini de kaydedin.|Seeing someone else operate a panel says little about transfer. Record renewal recipients too.
+Öğrenci listesi indirildi, ders bağlantıları görünmüyor.|The student list downloaded without course links.
+Verinin tamamını aldık.|All data is preserved.
+Öğrenci ve ders arasındaki ilişkiyi ayrı dosyada ararım.|Look for student-course relationships separately.
+İkinci bir tablo gerekebilir. Aynı isimdeki iki öğrenciyi yalnızca adlarıyla bağlamaktan kaçının. Örnek öğrenci kodlarını izleyin.|You may need a second table. Use sample identifiers to distinguish identical names.
+Kod teslim edildi, uygulama yalnız eski bilgisayarda açılıyor.|Code was delivered but runs only on the old machine.
+Teslim tamamlandı.|Handover is complete.
+Yeni ortamda kurulumun tekrarlanmasını isterim.|Request a repeat installation in a fresh environment.
+Kurulum tarifi eksik olabilir. Gereken servisleri ve ayar adlarını kaydedin. Özel erişim bilgilerini belgeye kopyalamayın.|Document required services and setting names without copying private credentials.
+@19
+Kayıt gününden üç gözlem|Three observations from enrolment day
+Ekibinizden yoğun bir dakikaya ilişkin üç kısa mesaj geldi. Bir sonraki toplantıda hangi soruyu sorarsanız gereksiz yatırım yapma ihtimalini azaltırsınız? Her mesajı kendi ölçüm aralığında değerlendirin.|Three messages describe a busy minute. Which follow-up question might prevent an unnecessary investment? Consider each measurement window separately.
+Ana sayfa hızlı, onay ekranı yavaş.|Home loads quickly but confirmation is slow.
+Bütün sunuculara kapasite ekleyelim.|Increase capacity everywhere.
+Onay işleminin süresini adımlara ayıralım.|Break confirmation time into steps.
+Sorun mesaj sağlayıcısını beklemekse web sunucusu sayısını artırmak sınırlı fayda sağlayabilir. En uzun beklemeyi önce bulun.|More web servers may have little effect if messaging causes the delay. Locate the longest wait.
+Kontenjan dolduğunda başvurular reddedildi.|Applications were declined after capacity filled.
+Her ret sistem hatasıdır.|Every decline is a technical failure.
+Dolu kontenjan yanıtlarıyla teknik hataları ayıralım.|Separate full classes from technical failures.
+Beklenen iş kuralı düzgün çalışmış olabilir. Yer varken reddedilenleri ve yanıt alamayanları ayrıca sayın.|A business rule may be working correctly. Count refusals with seats available and unanswered requests separately.
+Mesaj kuyruğu beş dakikada 50’den 200’e çıktı.|The message queue grew from 50 to 200 in five minutes.
+Bekleyen iki yüz mesaj kesinlikle kayıp.|Two hundred messages are lost.
+En eski mesajın yaşını ve çıkış hızını inceleyelim.|Inspect the oldest message age and processing rate.
+Dakikada net otuz iş birikmiş. Giriş azaldığında kuyruk eriyor mu? Kuyruk uzunluğu tek başına teslimat sonucunu anlatmaz.|Thirty jobs accumulated per minute on average. Does the backlog shrink when arrivals slow? Size alone cannot establish loss.
+@20
+Yenileme teklifinin küçük yazıları|The fine print of a replacement proposal
+İki yazılım ekibi fiyat verdi. Biri daha kısa süre vaat ediyor, diğeri geçişte iki sistemi birlikte çalıştırmayı öneriyor. Karşılaştırmadan önce üç varsayımı aynı kapsama getirin.|Two vendors submit proposals. One offers a shorter schedule and another runs both systems during transition. Align three assumptions before comparing them.
+Yeni sürüm altı haftada gösterilebilir.|A new version can be demonstrated in six weeks.
+Altı hafta sonra eskisini kapatabiliriz.|We can retire the old app in six weeks.
+İlk gerçek işlemin ve eski sistemi kapatmanın tarihlerini ayrı sorarım.|Ask separately for first live use and retirement.
+Gösterim örnek veriyle yapılabilir. Taşıma, mutabakat, eğitim ve geçiş desteği için kimin zaman ayıracağını belirleyin.|A demo can use sample data. Assign migration, reconciliation, training and support work.
+Eski sistemde tek bir müşteriye özel bir kural var.|One customer has an exceptional rule.
+Yalnız bir kişiyi etkilediği için kaldıralım.|Remove it because only one customer uses it.
+Kuralın iş gerekçesini ve etkilediği işlem değerini öğrenirim.|Find the reason and transaction value affected.
+Tek müşteri yüksek hacimli bir anlaşmayı temsil edebilir. Özel durumu örnek siparişle yeni çözümde deneyin.|A single customer may represent substantial volume. Try a sample order in the proposed system.
+İki sistemin aylık toplamları eşit.|Monthly totals match in both systems.
+Geçişi tamamlarız.|Complete the migration.
+Sipariş bazında farkları ve geri dönüş provasını incelerim.|Inspect order-level discrepancies and the rollback rehearsal.
+Bir fazla ve bir eksik işlem birbirini gizleyebilir. Tutar, durum ve referans eşleşmesini doğrulamadan eski kaynağı kapatmayın.|Offsetting discrepancies can hide in totals. Check amounts, statuses and references before retiring the old source.

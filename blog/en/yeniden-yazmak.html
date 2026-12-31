@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should You Rewrite Your Software or Improve It Gradually? | Yapay Zekâ Akademi</title>
+<meta name="description" content="“We could finish faster if we started over.” What evidence should you ask for when that claim reaches a management meeting?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/yeniden-yazmak.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Should You Rewrite Your Software or Improve It Gradually?">
+<meta property="og:description" content="“We could finish faster if we started over.” What evidence should you ask for when that claim reaches a management meeting?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/yeniden-yazmak.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/yeniden-yazmak.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/yeniden-yazmak.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/yeniden-yazmak.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Should You Rewrite Your Software or Improve It Gradually?", "description": "“We could finish faster if we started over.” What evidence should you ask for when that claim reaches a management meeting?", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/yeniden-yazmak.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/yeniden-yazmak.html">TR</a></nav></div></header>
+<main><article style="--accent:#125866">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Architecture Review</nav>
+<h1>Should You Rewrite Your Software or Improve It Gradually?</h1>
+<p class="lead">“We could finish faster if we started over.” What evidence should you ask for when that claim reaches a management meeting?</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Architecture Review</span> · 4 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Time to add a zone · Approval 9 days → Addresses 4 days → Code 2 days"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Time to add a zone</text><text x="32" y="111">Approval</text><rect x="200" y="90" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="90" width="265.0" height="28" fill="#125866" rx="5"/><text x="606" y="111" text-anchor="end">9 days</text><text x="32" y="171">Addresses</text><rect x="200" y="150" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="150" width="117.77777777777777" height="28" fill="#dd9623" rx="5"/><text x="606" y="171" text-anchor="end">4 days</text><text x="32" y="231">Code</text><rect x="200" y="210" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="210" width="58.888888888888886" height="28" fill="#125866" rx="5"/><text x="606" y="231" text-anchor="end">2 days</text></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Turn frustration into a measurable task</a></li><li><a href="#s2">Ask three options the same question</a></li><li><a href="#s3">Rehearse a narrow migration</a></li><li><a href="#s4">The fine print of a replacement proposal</a></li><li><a href="#s5">Compare the first twelve months</a></li><li><a href="#s6">A worksheet for your example</a></li></ol></aside>
+<h2 id="s1">Turn frustration into a measurable task</h2>
+<p>A distributor needs three weeks to add a delivery zone. Management blames old software. The last change spent nine days awaiting approval, four cleaning addresses and two in development. In this fictional case which days could new software alone recover?</p>
+<p>Repeat for the last three changes. One delay might be exceptional. Repeated manual table fixes suggest input problems. Changes spanning five systems call for a dependency map.</p>
+<h2 id="s2">Ask three options the same question</h2>
+<div class="table"><table><tr><th>Option</th><th>First proof</th><th>Hidden cost</th></tr><tr><td>Improve in place</td><td>One rule changes faster</td><td>Old dependencies</td></tr><tr><td>Gradual replacement</td><td>One zone runs separately</td><td>Running both systems</td></tr><tr><td>Full rewrite</td><td>Critical path works again</td><td>Migration and training</td></tr></table></div>
+<p>Comparing time to first demo is misleading. Estimate effort until a zone can receive orders, support can explain the result and the team can reverse a bad decision.</p>
+<h2 id="s3">Rehearse a narrow migration</h2>
+<p>Choose one zone and fictional addresses. Compare delivery decisions under both rules. Investigate discrepancies before calling them defects. Is there a longstanding exception or an old mistake? Ask the business owner to decide using examples.</p>
+<p>Gradual migration can replace one function while others stay active. For a while both need monitoring. Assign responsibility for removing temporary connections and define evidence for retiring the old component.</p>
+<p>Record findings in a risk register with evidence, impact, likelihood and a recommendation on each row. Sort the recommendations into now, next period and long term.</p>
+<blockquote>Record the next investment, the uncertainty it addresses and a stopping condition. Review the small trial with management before committing to wholesale replacement.</blockquote>
+<h2 id="s4">The fine print of a replacement proposal</h2>
+<p>Two vendors submit proposals. One offers a shorter schedule and another runs both systems during transition. Align three assumptions before comparing them.</p>
+<p>Read each observation, choose an option and write down your reasoning before opening the answer. If you chose differently, identify the smallest piece of evidence that would change your mind.</p>
+<section class="case"><small>Case 1 / 3</small><h3>A new version can be demonstrated in six weeks.</h3>
+<ol type="A"><li>Ask separately for first live use and retirement.</li><li>We can retire the old app in six weeks.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Ask separately for first live use and retirement.</strong></p><p>A demo can use sample data. Assign migration, reconciliation, training and support work.</p></details></section>
+<section class="case"><small>Case 2 / 3</small><h3>One customer has an exceptional rule.</h3>
+<ol type="A"><li>Remove it because only one customer uses it.</li><li>Find the reason and transaction value affected.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Find the reason and transaction value affected.</strong></p><p>A single customer may represent substantial volume. Try a sample order in the proposed system.</p></details></section>
+<section class="case"><small>Case 3 / 3</small><h3>Monthly totals match in both systems.</h3>
+<ol type="A"><li>Inspect order-level discrepancies and the rollback rehearsal.</li><li>Complete the migration.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Inspect order-level discrepancies and the rollback rehearsal.</strong></p><p>Offsetting discrepancies can hide in totals. Check amounts, statuses and references before retiring the old source.</p></details></section>
+<h2 id="s5">Compare the first twelve months</h2>
+<p>One team estimates eighty days of improvements and eight days of maintenance a month. Another estimates a hundred and twenty days for a rewrite and three monthly. With twelve months of maintenance each, the totals are 176 and 156 working days.</p>
+<p>Migration adds fifteen days and parallel operation ten more. The rewrite now totals 181 days. A five-day gap might fall inside estimation error. Compare time to first customer benefit and reversibility. Where day rates differ, compare responsibilities and prices separately.</p>
+<h2 id="s6">A worksheet for your example</h2>
+<p>Rewrite these three entries with an example from your own work: scope the task, name the immediate consequence of a bad decision and choose a record you can actually open.</p>
+<dl><dt>Subject</dt><dd>estimated first-year effort for both options</dd><dt>Outcome to avoid</dt><dd>leaving migration and parallel operation out of the budget</dd><dt>Verification source</dt><dd>workday estimates for equivalent deliverables</dd></dl>
+<p>Further reading · <a href="https://martinfowler.com/bliki/StranglerFigApplication.html">Martin Fowler · Strangler Fig</a></p>
+<section class="cta"><small>Related consulting</small><h2>Architecture Review</h2><a href="../../en/mimari-degerlendirme.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="calisan-kod.html">Why AI-Generated Code Can Work and Still Cause Trouble →</a></p><p><a href="buyume.html">What Changes When Your App Grows from 10 Users to 10,000? →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>
