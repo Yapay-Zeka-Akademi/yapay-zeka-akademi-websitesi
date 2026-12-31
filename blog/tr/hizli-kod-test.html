@@ -31,7 +31,7 @@
 <aside><strong>Bu yazıda</strong><ol><li><a href="#s1">Bir ekranın ötesini test edin</a></li><li><a href="#s2">Beklenen tabloyu uygulamadan ayrı hazırlayın</a></li><li><a href="#s3">Hata gerçekten yakalanıyor mu?</a></li></ol></aside>
 <h2 id="s1">Bir ekranın ötesini test edin</h2>
 <p>Kıyı Kahve’nin örnek aboneliğinde mayıs ve haziranda ikişer paket gönderilecek. Müşteri mayısı atladı. İlk test, düğmeye basıldığında ekranda beklenen mesajın çıktığını doğruluyor. Bu değerli bir kontrol, ancak ertesi sabah yazıcıdan çıkan fiş hakkında bilgi vermiyor. Ekibe soracağım ilk soru şu olurdu: Depo çalışanı bu özelliğin doğru çalıştığını nasıl anlar?</p>
-<p>İki örnek abonelik oluşturun. Deniz yalnız mayısı atlasın, Ekin hiçbir değişiklik yapmasın. Ekin’i denemeye dahil etmek önemlidir. Herkesin mayıs gönderisini kapatan bir hata Deniz’in ekranında kusursuz görünebilir.</p>
+<p>İki örnek abonelik oluşturun. Deniz yalnız mayısı atlasın, Ekin hiçbir değişiklik yapmasın. Ekin’i denemeye dâhil etmek önemlidir. Herkesin mayıs gönderimini kapatan bir hata Deniz’in ekranında kusursuz görünebilir.</p>
 <div class="table"><table><tr><th>Abone</th><th>Mayıs paket</th><th>Haziran paket</th><th>Hesap</th></tr><tr><td>Deniz</td><td>0</td><td>2</td><td>Etkin</td></tr><tr><td>Ekin</td><td>2</td><td>2</td><td>Etkin</td></tr></table></div>
 <h2 id="s2">Beklenen tabloyu uygulamadan ayrı hazırlayın</h2>
 <p>Aynı fonksiyon hem paket listesini hem testin beklediği listeyi hesaplıyorsa aynı hata iki tarafta da tekrarlanabilir. Yukarıdaki dört miktarı işletmenin onayladığı bir örnek olarak saklayın. Her denemeden önce aynı başlangıç durumunu kurun. Bir test diğerinin oluşturduğu kayda dayanıyorsa tek başına çalıştırıldığında ne olduğunu izleyin.</p>
