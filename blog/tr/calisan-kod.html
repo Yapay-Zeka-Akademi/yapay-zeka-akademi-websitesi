@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapay Zekâyla Yazılan Kod Neden Çalışır Ama Yine de Sorunlu Olabilir? | Yapay Zekâ Akademi</title>
+<meta name="description" content="Sepette toplam doğru, faturada yanlış. Aynı indirimin üç farklı yerde hesaplandığı kurgusal bir mağazada hatanın izini sürelim.">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Yapay Zekâyla Yazılan Kod Neden Çalışır Ama Yine de Sorunlu Olabilir?">
+<meta property="og:description" content="Sepette toplam doğru, faturada yanlış. Aynı indirimin üç farklı yerde hesaplandığı kurgusal bir mağazada hatanın izini sürelim.">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/calisan-kod.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Yapay Zekâyla Yazılan Kod Neden Çalışır Ama Yine de Sorunlu Olabilir?", "description": "Sepette toplam doğru, faturada yanlış. Aynı indirimin üç farklı yerde hesaplandığı kurgusal bir mağazada hatanın izini sürelim.", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "tr", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/tr/calisan-kod.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../index.html#paketler">Eğitimler</a><a href="../../index.html#danismanlik">Danışmanlık</a><a href="index.html">Blog</a><a href="../../index.html#iletisim">İletişim</a><a class="language" lang="en" hreflang="en" href="../en/calisan-kod.html">EN</a></nav></div></header>
+<main><article style="--accent:#953e26">
+<nav class="crumb"><a href="../../index.html">Ana sayfa</a> / <a href="index.html">Blog</a> / Ürün ve Kod Değerlendirme</nav>
+<h1>Yapay Zekâyla Yazılan Kod Neden Çalışır Ama Yine de Sorunlu Olabilir?</h1>
+<p class="lead">Sepette toplam doğru, faturada yanlış. Aynı indirimin üç farklı yerde hesaplandığı kurgusal bir mağazada hatanın izini sürelim.</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Ürün ve Kod Değerlendirme</span> · 5 dk okuma</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="İndirim öncesi ve sonrası · Sepet 1000 TL → Ödeme 900 TL → Fatura 1000 TL"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">İndirim öncesi ve sonrası</text><text x="32" y="111">Sepet</text><rect x="200" y="90" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="90" width="265.0" height="28" fill="#953e26" rx="5"/><text x="606" y="111" text-anchor="end">1000 TL</text><text x="32" y="171">Ödeme</text><rect x="200" y="150" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="150" width="238.5" height="28" fill="#dd9623" rx="5"/><text x="606" y="171" text-anchor="end">900 TL</text><text x="32" y="231">Fatura</text><rect x="200" y="210" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="210" width="265.0" height="28" fill="#953e26" rx="5"/><text x="606" y="231" text-anchor="end">1000 TL</text></svg></figure>
+<aside><strong>Bu yazıda</strong><ol><li><a href="#s1">Tek bir örnek nasıl yanıltır?</a></li><li><a href="#s2">İlk düzeltmeyi kabul etmeden önce</a></li><li><a href="#s3">İnceleme raporunu okuyun</a></li><li><a href="#s4">Kampanya kuralı değişince</a></li><li><a href="#s5">İnceleme toplantısında ne isteyeceksiniz?</a></li><li><a href="#s6">Düzeltmenin eski siparişlere etkisini ölçün</a></li><li><a href="#s7">Kendi örneğiniz için çalışma notu</a></li></ol></aside>
+<h2 id="s1">Tek bir örnek nasıl yanıltır?</h2>
+<p>Mağaza 1.000 TL ve üzerindeki alışverişlerde 100 TL indirim yapıyor. İlk gösterimde 1.200 TL’lik sepet kullanılmış ve her yerde 1.100 TL görünmüş. Bir müşteri tam 1.000 TL’ye ulaştığında ise ödeme özeti 900, fatura 1.000 TL gösteriyor.</p>
+<p>Önce kampanya metnini bulun. “Üzeri” ve “ve üzeri” farklı kurallardır. İşletme sahibi sınırı onayladıktan sonra beklediğiniz değerleri koddan bağımsız biçimde yazın. Ardından üç ekranda aynı sepetleri deneyin.</p>
+<div class="table"><table><tr><th>Sepet</th><th>Beklenen</th><th>Ödeme</th><th>Fatura</th></tr><tr><td>999</td><td>999</td><td>999</td><td>999</td></tr><tr><td>1.000</td><td>900</td><td>900</td><td>1.000</td></tr><tr><td>1.001</td><td>901</td><td>901</td><td>901</td></tr></table></div>
+<h2 id="s2">İlk düzeltmeyi kabul etmeden önce</h2>
+<p>Faturada 1.000 gördüğünüzde doğrudan 900 yazdırmak cazip gelebilir. Peki kampanya bittiğinde ne olacak? İnceleyen kişiden indirim kararının nerelerde verildiğini göstermesini isteyin. Sepet, ödeme ve fatura birbirinden bağımsız karar veriyorsa sonraki kampanyada aynı sorun tekrarlanabilir.</p>
+<p>Teklif edilecek iyileştirmede onaylı siparişin tutarı, uygulanan kural ve o anki indirim birlikte korunabilir. Geçmiş fatura açıldığında bugünkü kampanya önceki fiyatı değiştirmemeli. İade sırasında hangi bedelin esas alınacağını işletmeyle ayrıca konuşun.</p>
+<h2 id="s3">İnceleme raporunu okuyun</h2>
+<p>İyi bir bulguya bakarak aynı durumu tekrar oluşturabilmelisiniz. “Kod karmaşık” ifadesi neyin riskte olduğunu anlatmaz. “Tam eşikteki siparişlerde faturayla ödeme arasında 100 TL fark oluşuyor” cümlesi iş sahibinin karar verebileceği bir başlangıçtır.</p>
+<p>Bizim inceleme raporlarımızda bulgular dört başlıkta toplanır: ürün ve akış, yapı, güvenlik ve veri, yedek ve bakım. Bu bulgu yapı başlığına girer, çünkü aynı karar üç ayrı yerde veriliyor. Rapor dört öneriden biriyle biter: devam edin, önce düzeltin, yapıyı toparlayın ya da başka bir yol seçin. Bu örnekteki öneri “önce düzeltin” olurdu.</p>
+<blockquote>İnceleme talebi: Üç örneği deneme ortamında tekrarlayın. Kampanya kapalıyken de deneyin. Düzeltmeden önce ve sonra aynı siparişin sepet, ödeme ve fatura tutarlarını gösterin. Geçmiş kayıtlar için ayrıca etki listesi çıkarın.</blockquote>
+<h2 id="s4">Kampanya kuralı değişince</h2>
+<p>Bir mağaza indirim uygulamasına üç yeni koşul ekliyor. Her değişikliği yazılımcıya iletmeden önce bir örnek sepetle anlatın. Sayılardan birini değiştirdiğinizde beklenen tutar da değişiyor mu?</p>
+<p>Aşağıdaki her örnekte önce elinizdeki bilgiyi okuyun. İki seçenekten birini seçip gerekçenizi bir cümlede yazın. Ardından çözümü açın. Farklı bir cevap verdiyseniz kararınızı değiştirecek en küçük ek bilgiyi not edin.</p>
+<section class="case"><small>Örnek 1 / 3</small><h3>1.050 TL sepetin 100 TL’si kampanya dışı.</h3>
+<ol type="A"><li>Toplam bin lirayı geçtiği için indirim vardır.</li><li>Uygun ürün tutarı 950 TL ise eşiğe erişilmez.</li></ol>
+<details><summary>Çözümü incele</summary><p><strong>B · Uygun ürün tutarı 950 TL ise eşiğe erişilmez.</strong></p><p>Kampanyanın hangi alt toplam üzerinden çalıştığını kesinleştirin. İndirim dışı ürün göstergesi faturayla aynı kaynaktan gelmeli.</p></details></section>
+<section class="case"><small>Örnek 2 / 3</small><h3>Kampanya dün bitti. Dünkü sipariş bugün görüntüleniyor.</h3>
+<ol type="A"><li>Onay anındaki fiyat dökümünü gösteririm.</li><li>Bugünkü kuralla fiyatı güncellerim.</li></ol>
+<details><summary>Çözümü incele</summary><p><strong>A · Onay anındaki fiyat dökümünü gösteririm.</strong></p><p>Tarihsel kayıtları yeniden hesaplamak müşteriyle paylaşılan belgeyi değiştirebilir. Yeni sipariş ile eski sipariş görüntüsünü ayrı sınayın.</p></details></section>
+<section class="case"><small>Örnek 3 / 3</small><h3>Müşteri iki üründen birini iade ediyor.</h3>
+<ol type="A"><li>İndirimin tamamını iade edilen ürüne yüklerim.</li><li>Onaylı iade ve indirim dağıtım kuralını isterim.</li></ol>
+<details><summary>Çözümü incele</summary><p><strong>B · Onaylı iade ve indirim dağıtım kuralını isterim.</strong></p><p>İade sonrasında tutar eşik altında kalabilir. Yazılımın hangi kararı vermesini beklediğinizi iş sahibiyle sayısal örnek üzerinden netleştirin.</p></details></section>
+<h2 id="s5">İnceleme toplantısında ne isteyeceksiniz?</h2>
+<p>Bir bulgunun başına etkilenen işi yazın. Sonra ürünü ilk defa gören birinin aynı sonucu elde edebilmesi için gereken en küçük örneği seçin. Müşteri bilgilerini dışarıda bırakın. Ekran görüntüsüne hangi sürümde ve hangi rol ile çalıştığınızı ekleyin. Yalnızca görünen belirtiyi kaydedin. Neden hakkındaki tahminlerinizi ayrı bir satıra taşıyın.</p>
+<p>Geliştiriciye iki soru sorun. Sorun hangi başka işlerde ortaya çıkabilir? Bir sonraki değişiklikte geri gelirse bunu nasıl fark edeceğiz? İlk sorunun cevabı inceleme kapsamını, ikincisi düzeltmenin nasıl korunacağını belirler. Bir işin düzgün göründüğü tek ekranın ötesinde başka bir kişinin aynı veriyi kullandığı yere de bakın.</p>
+<p>Düzeltme teklifinde süre kadar teslim edilecek kanıtı da konuşun. Önceki örnek başarısızken alınan kayıtla düzeltme sonrasındaki kaydı eşleştirin. Çalışma tamamlandığında bu iki örneği kurumunuzun erişebildiği bir yerde tutun. Benzer bir konu aylar sonra yeniden gündeme geldiğinde eski kararın hangi koşullarda verildiğini görebilirsiniz.</p>
+<h2 id="s6">Düzeltmenin eski siparişlere etkisini ölçün</h2>
+<p>Bir ay içinde bin liralık kırk sipariş olduğunu varsayın. Bunların on tanesi kampanya başlamadan önce verilmiş. Beşinde indirim dışı ürünler var ve kalan yirmi beşinde bütün ürünler uygun. Yalnızca sepet tutarını ararsanız kırk siparişin tamamını sorunlu sanabilirsiniz. Önce tarihi ve ürün kapsamını uygulayın. Sonra ödeme kaydıyla faturayı aynı sipariş numarasından eşleştirin.</p>
+<p>Uygun yirmi beş siparişten sekizinde yüz liralık fark buldunuz. Belgeler arasındaki toplam fark sekiz yüz liradır. Bu sayı henüz müşteriden fazla tahsil edilen tutarı göstermez. Gerçekte ödenen miktarı ödeme kaydından, müşteriye gösterilen fiyatı sipariş onayından ve düzenlenen belgeyi fatura sisteminden ayrı ayrı doğrulayın. Gerekli işlemleri ilgili ekibin onayına bırakın. İlk rapora örnek seçiminizi de yazarsanız daha sonra kampanya dışı beş siparişin neden ayrıldığını açıklayabilirsiniz.</p>
+<h2 id="s7">Kendi örneğiniz için çalışma notu</h2>
+<p>Aşağıdaki üç satırı kendi işinizden bir örnekle yeniden yazın: işi sınırlandırın, yanlış bir kararın en yakın sonucunu belirtin ve gerçekten açıp bakabileceğiniz kaydı seçin.</p>
+<dl><dt>İncelenen konu</dt><dd>indirim sınırındaki siparişler</dd><dt>Kaçınmak istediğimiz sonuç</dt><dd>belge farkının doğrudan tahsilat hatası kabul edilmesi</dd><dt>Kontrol kaynağı</dt><dd>sipariş onayı, ödeme kaydı ve fatura üçlüsü</dd></dl>
+
+<section class="cta"><small>İlgili danışmanlık</small><h2>Ürün ve Kod Değerlendirme</h2><a href="../../kod-degerlendirme.html">Ayrıntıları inceleyin →</a></section>
+<h2>İlgili yazılar</h2><p><a href="vibe-coding.html">Vibe Coding Nedir? Nerede İşe Yarar, Nerede Risklidir? →</a></p><p><a href="yeniden-yazmak.html">Mevcut Yazılımınızı Yeniden mi Yazmalısınız, İyileştirmeli misiniz? →</a></p>
+<a href="index.html">← Tüm yazılar</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../kvkk-ve-gizlilik.html">KVKK ve gizlilik</a></div></footer>
+</body></html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Happens When Your Automation Gets It Wrong? | Yapay Zekâ Akademi</title>
+<meta name="description" content="An order was recorded but no success message appeared. Would retrying put a second parcel on the road?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/otomasyon-hatalari.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Happens When Your Automation Gets It Wrong?">
+<meta property="og:description" content="An order was recorded but no success message appeared. Would retrying put a second parcel on the road?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/otomasyon-hatalari.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/otomasyon-hatalari.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/otomasyon-hatalari.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/otomasyon-hatalari.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Happens When Your Automation Gets It Wrong?", "description": "An order was recorded but no success message appeared. Would retrying put a second parcel on the road?", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/otomasyon-hatalari.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/otomasyon-hatalari.html">TR</a></nav></div></header>
+<main><article style="--accent:#146449">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Automate Your Own Work</nav>
+<h1>What Happens When Your Automation Gets It Wrong?</h1>
+<p class="lead">An order was recorded but no success message appeared. Would retrying put a second parcel on the road?</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Automate Your Own Work</span> · 3 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Sample workflow · Request → Warehouse → Notice"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Sample workflow</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#146449"/><path d="M-20 -27H20V27H-20Z M-10 -12H10 M-10 0H10 M-10 12H2" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Request</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#146449" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M-24 -12L0 -24L24 -12V13L0 25L-24 13Z M-24 -12L0 0L24 -12 M0 0V25" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Warehouse</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#146449" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#146449"/><path d="M-25 -17H25V17H-25Z M-25 -17L0 3L25 -17" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Notice</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">An order between two screens</a></li><li><a href="#s2">Make states visible</a></li><li><a href="#s3">Rehearse with three envelopes</a></li><li><a href="#s4">Three endings for one order</a></li><li><a href="#s5">When processing resumes</a></li><li><a href="#s6">A worksheet for your example</a></li></ol></aside>
+<h2 id="s1">An order between two screens</h2>
+<p>In a fictional shop a form populates a sheet, creates a packing job and triggers a message. The connection drops just after the warehouse accepts the job. The form shows pending while a parcel is being packed. Rerunning everything may widen that gap.</p>
+<p>Assign a stable reference at intake. Reuse it on retries. If the warehouse can reliably identify existing jobs by reference, retrieve the original result. Otherwise set the ambiguous record aside for a person.</p>
+<h2 id="s2">Make states visible</h2>
+<div class="table"><table><tr><th>Last event</th><th>Question</th><th>First action</th></tr><tr><td>Form received</td><td>Complete?</td><td>Separate gaps</td></tr><tr><td>Sent to warehouse</td><td>Job number?</td><td>Look up reference</td></tr><tr><td>Accepted</td><td>Notice sent?</td><td>Check notice alone</td></tr><tr><td>Two jobs</td><td>Already shipped?</td><td>Hold dispatch</td></tr></table></div>
+<p>A queue can contain reference, last completed step, time and owner. Avoid copying customer details into alerts. Make open cases visible so the next shift can take responsibility.</p>
+<h2 id="s3">Rehearse with three envelopes</h2>
+<p>Label three envelopes intake, warehouse and notification. Have one person move order cards along. Another stops the game and hides the last acknowledgement. Can a replacement operator reconstruct what happened?</p>
+<p>Try a repeated order and then two distinct orders from one buyer. Deduplication by customer name could lose a real sale. The order reference distinguishes them.</p>
+<p>Reconcile unique orders, jobs and exceptions by reference at closing. Matching totals can conceal a duplicate and a missing parcel.</p>
+<h2 id="s4">Three endings for one order</h2>
+<p>Follow sample order S-48 in three independent rehearsals. Identify completed work and predict what another attempt would do.</p>
+<p>Read each observation, choose an option and write down your reasoning before opening the answer. If you chose differently, identify the smallest piece of evidence that would change your mind.</p>
+<section class="case"><small>Case 1 / 3</small><h3>Warehouse job D-18 exists but sales has no result.</h3>
+<ol type="A"><li>Check that D-18 belongs to S-48.</li><li>Open another warehouse job.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Check that D-18 belongs to S-48.</strong></p><p>If the job matches, link it to sales without requesting a new parcel.</p></details></section>
+<section class="case"><small>Case 2 / 3</small><h3>The parcel left but messaging did not respond.</h3>
+<ol type="A"><li>Rerun the whole order.</li><li>Check message history independently.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Check message history independently.</strong></p><p>Delivery receipts can arrive late. Verify the missing message and leave shipping alone.</p></details></section>
+<section class="case"><small>Case 3 / 3</small><h3>Two orders share a name and address but have different references.</h3>
+<ol type="A"><li>Compare both requests and confirmations.</li><li>Delete the second order.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Compare both requests and confirmations.</strong></p><p>The customer may want another item. Escalate uncertainty and retain the decision against both references.</p></details></section>
+<h2 id="s5">When processing resumes</h2>
+<p>Ten orders are pending after an outage. Three have been packed, four never reached the warehouse and three have unknown status. Restarting in time order might duplicate packing. Separate the groups, note parcel references, transfer confirmed missing jobs and assign owners for unknowns.</p>
+<p>Track the original ten references separately. A queue falling from ten to eight could reflect seven completions and five arrivals. Preserve each outcome so you can explain the incident later.</p>
+<h2 id="s6">A worksheet for your example</h2>
+<p>Rewrite these three entries with an example from your own work: scope the task, name the immediate consequence of a bad decision and choose a record you can actually open.</p>
+<dl><dt>Subject</dt><dd>orders pending after a connection loss</dd><dt>Outcome to avoid</dt><dd>packing an order twice</dd><dt>Verification source</dt><dd>the warehouse job register</dd></dl>
+
+<section class="cta"><small>Related training</small><h2>Automate Your Own Work</h2><a href="../../en/kendi-isini-coz.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="pdf-excel.html">How to Bring PDF Invoices into Excel Automatically →</a></p><p><a href="calisan-kod.html">Why AI-Generated Code Can Work and Still Cause Trouble →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

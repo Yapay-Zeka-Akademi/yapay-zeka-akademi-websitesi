@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Bring PDF Invoices into Excel Automatically | Yapay Zekâ Akademi</title>
+<meta name="description" content="Twelve attachments arrive. Two are copies of the same invoice and one invoice spans two pages. How many rows should you have?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/pdf-excel.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Bring PDF Invoices into Excel Automatically">
+<meta property="og:description" content="Twelve attachments arrive. Two are copies of the same invoice and one invoice spans two pages. How many rows should you have?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/pdf-excel.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/pdf-excel.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/pdf-excel.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Bring PDF Invoices into Excel Automatically", "description": "Twelve attachments arrive. Two are copies of the same invoice and one invoice spans two pages. How many rows should you have?", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/pdf-excel.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/pdf-excel.html">TR</a></nav></div></header>
+<main><article style="--accent:#146449">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Automate Your Own Work</nav>
+<h1>How to Bring PDF Invoices into Excel Automatically</h1>
+<p class="lead">Twelve attachments arrive. Two are copies of the same invoice and one invoice spans two pages. How many rows should you have?</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Automate Your Own Work</span> · 4 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Sample workflow · 12 files → 1 duplicate → 11 invoices"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Sample workflow</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#146449"/><path d="M-25 -17H25V17H-25Z M-25 -17L0 3L25 -17" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">12 files</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#146449" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M-24 -20H24L5 1V20L-5 24V1Z" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">1 duplicate</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#146449" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#146449"/><path d="M-20 -27H20V27H-20Z M-10 -12H10 M-10 0H10 M-10 12H2" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">11 invoices</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Decide what a row represents</a></li><li><a href="#s2">Follow the structure of the PDF</a></li><li><a href="#s3">Make the second reading easy</a></li><li><a href="#s4">Three invoices awaiting review</a></li><li><a href="#s5">When a row breaks in two</a></li><li><a href="#s6">A worksheet for your example</a></li></ol></aside>
+<h2 id="s1">Decide what a row represents</h2>
+<p>Here one row represents an invoice. Setting aside the extra copy leaves eleven documents. Keep line items in another table for purchasing analysis. Repeating the invoice total against three products would triple the amount.</p>
+<p>Pick three sample files. Include selectable text, a scan and a document whose total appears on page two. Read them manually to create an answer key. Mark illegible digits as uncertain.</p>
+<h2 id="s2">Follow the structure of the PDF</h2>
+<p>In Excel with the Power Query PDF connector, import from PDF and inspect detected tables. The header may contain the date and number while the amount appears elsewhere. The last product row may have little to do with the balance due.</p>
+<p>Try approved optical character recognition on image-only documents. Normalize the output into the same columns. Reuse a supplier transformation only on matching layouts. Send unfamiliar layouts to a review sheet.</p>
+<blockquote>Extract supplier code, document number, date, currency and balance due from this sample. Show the source line beside each field. Leave missing values blank. Show subtotal and balance separately when they differ.</blockquote>
+<h2 id="s3">Make the second reading easy</h2>
+<div class="table"><table><tr><th>Source</th><th>Invoice</th><th>Decision</th></tr><tr><td>file1</td><td>A 0042</td><td>First entry</td></tr><tr><td>file2</td><td>A 0042</td><td>Possible copy</td></tr><tr><td>file3</td><td>B 0042</td><td>Different supplier</td></tr><tr><td>file4</td><td>C 0091</td><td>Missing currency</td></tr></table></div>
+<p>Compare supplier and number together. Check year when numbering restarts. Preserve conflicting amounts for review. Sum currencies separately and check amounts against originals before any payment step.</p>
+<h2 id="s4">Three invoices awaiting review</h2>
+<p>An import leaves two similar identifiers, an inconsistent amount and an undated attachment. Imagine you have the original beside the extracted value.</p>
+<p>Read each observation, choose an option and write down your reasoning before opening the answer. If you chose differently, identify the smallest piece of evidence that would change your mind.</p>
+<section class="case"><small>Case 1 / 3</small><h3>One file reads O17, another 017.</h3>
+<ol type="A"><li>Zoom into both originals and confirm numbering.</li><li>Replace every letter O with zero.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Zoom into both originals and confirm numbering.</strong></p><p>Some identifiers contain letters. Bulk changes can merge distinct invoices. Retain the raw text.</p></details></section>
+<section class="case"><small>Case 2 / 3</small><h3>Both pages show an 800 lira carryover.</h3>
+<ol type="A"><li>Add both for 1,600.</li><li>Reconcile the carryover against the final total.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Reconcile the carryover against the final total.</strong></p><p>The second page may repeat the closing line. Separate subtotals, discounts and final amount.</p></details></section>
+<section class="case"><small>Case 3 / 3</small><h3>The invoice date is unreadable. The email arrived yesterday.</h3>
+<ol type="A"><li>Keep receipt date separate and request the issue date.</li><li>Use yesterday as the invoice date.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Keep receipt date separate and request the issue date.</strong></p><p>Transmission time does not establish issue date. Hold date-dependent reporting until a readable copy arrives.</p></details></section>
+<h2 id="s5">When a row breaks in two</h2>
+<p>A PDF shows “Metal work” on one row and “table” on the next. Quantity and price appear only on the first line. Dropping the second line loses part of the name. Joining every blank-price row could include headers. Inspect the original alignment first.</p>
+<p>Open three more files from the supplier. Note which lines contain code, line number and quantity together. Merge confirmed continuations in a copy. Recheck item count and the final item at each page break. Matching amounts cannot establish correct product names.</p>
+<h2 id="s6">A worksheet for your example</h2>
+<p>Rewrite these three entries with an example from your own work: scope the task, name the immediate consequence of a bad decision and choose a record you can actually open.</p>
+<dl><dt>Subject</dt><dd>invoice rows spanning two pages</dd><dt>Outcome to avoid</dt><dd>double counting carried amounts</dd><dt>Verification source</dt><dd>balance due on the final source page</dd></dl>
+<p>Further reading · <a href="https://learn.microsoft.com/en-us/power-query/connectors/pdf">Microsoft Learn · Power Query PDF</a></p>
+<section class="cta"><small>Related training</small><h2>Automate Your Own Work</h2><a href="../../en/kendi-isini-coz.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="pazartesi-raporu.html">How to Automate Your Monday Excel Report →</a></p><p><a href="veri-paylasimi.html">What Can Employees Share with an AI Tool? →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

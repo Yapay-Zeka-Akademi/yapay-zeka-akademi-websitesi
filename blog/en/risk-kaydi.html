@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Read the Risk Register in an Architecture Review | Yapay Zekâ Akademi</title>
+<meta name="description" content="The report lists three risks and all three look serious. If management can fund only one this quarter, where do you start?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/risk-kaydi.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Read the Risk Register in an Architecture Review">
+<meta property="og:description" content="The report lists three risks and all three look serious. If management can fund only one this quarter, where do you start?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/risk-kaydi.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/risk-kaydi.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/risk-kaydi.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/risk-kaydi.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Read the Risk Register in an Architecture Review", "description": "The report lists three risks and all three look serious. If management can fund only one this quarter, where do you start?", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/risk-kaydi.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/risk-kaydi.html">TR</a></nav></div></header>
+<main><article style="--accent:#125866">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Architecture Review</nav>
+<h1>How to Read the Risk Register in an Architecture Review</h1>
+<p class="lead">The report lists three risks and all three look serious. If management can fund only one this quarter, where do you start?</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Architecture Review</span> · 3 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Sample workflow · Evidence → Impact and likelihood → Roadmap"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Sample workflow</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#125866"/><path d="M-20 -27H20V27H-20Z M-10 -12H10 M-10 0H10 M-10 12H2" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Evidence</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#125866" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M-24 -20V21H24 M-15 9L-4 -5L5 0L21 -21 M9 -21H21V-9" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Impact and likelihood</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#125866" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#125866"/><path d="M-23 -17H23V23H-23Z M-12 -25V-10 M12 -25V-10 M-23 -4H23 M-9 9l6 6 13 -12" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Roadmap</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Look for evidence beside every risk</a></li><li><a href="#s2">Turn impact into money and hours</a></li><li><a href="#s3">Give the roadmap an owner and a date</a></li></ol></aside>
+<h2 id="s1">Look for evidence beside every risk</h2>
+<p>A fictional retailer’s order system takes orders from web and mobile. The review ends with three findings: the main database has no standby server, payments depend on a single provider and reports slow down the live system. A sentence such as “the system is fragile” supports no decision. Ask to see what each finding rests on: an interview note, a configuration record or a past outage.</p>
+<div class="table"><table><tr><th>Risk</th><th>Evidence</th><th>Impact</th><th>Likelihood</th><th>Recommendation</th></tr><tr><td>Main data on one server</td><td>Configuration record</td><td>No orders taken</td><td>Once a year</td><td>Now</td></tr><tr><td>Payments with one provider</td><td>Contract and code</td><td>No payments taken</td><td>Every few years</td><td>Next period</td></tr><tr><td>Reports on the live system</td><td>Month-end measurement</td><td>Pages slow down</td><td>Every month</td><td>Long term</td></tr></table></div>
+<h2 id="s2">Turn impact into money and hours</h2>
+<p>Suppose the company takes 200 orders an hour with an average basket of 500 lira. If the main server fails and recovery takes four hours, 800 orders worth 400,000 lira are at risk. If a standby server costs 300,000 lira a year, one expected outage a year covers that investment on its own. Some customers will come back later, so do not present the figure as a certain loss. Write the assumption beside it.</p>
+<p>The reporting slowdown happens every month but its impact is small: pages are slow for a few hours at month end and no orders are lost. A frequent problem should not jump ahead of a rare but severe one. Rank by reading impact and likelihood together.</p>
+<blockquote>For each row in this fictional risk register, list the assumptions still missing from the impact estimate. Separate figures based on measurement from estimates. Do not propose a ranking. Write only the questions to put to the decision maker.</blockquote>
+<h2 id="s3">Give the roadmap an owner and a date</h2>
+<p>Split recommendations into now, next period and long term. Add an owner, a date and the evidence that will show the risk is closed to each row. For the standby server that evidence is a failover rehearsal: do not call the risk closed until you have seen orders continue with the main server switched off. The executive summary should cover these three rows in plain language and the technical appendix in detail.</p>
+<section class="case"><small>Your turn</small><h3>The technical team says the standby server is installed. Is the risk closed?</h3><details><summary>Show answer</summary><p>Not yet. Switch off the main server in a planned rehearsal and check that orders continue and no data is missing.</p></details></section>
+
+<section class="cta"><small>Related consulting</small><h2>Architecture Review</h2><a href="../../en/mimari-degerlendirme.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="buyume.html">What Changes When Your App Grows from 10 Users to 10,000? →</a></p><p><a href="yeniden-yazmak.html">Should You Rewrite Your Software or Improve It Gradually? →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

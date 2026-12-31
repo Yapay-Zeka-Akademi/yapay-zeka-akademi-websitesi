@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a Small Payment Error Can Turn into a Second Charge | Yapay Zekâ Akademi</title>
+<meta name="description" content="The buyer sees a bank notification for Kıyı Coffee’s 600-lira order K-104. Checkout is still spinning. Should they try again?">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/odeme-tekrar.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How a Small Payment Error Can Turn into a Second Charge">
+<meta property="og:description" content="The buyer sees a bank notification for Kıyı Coffee’s 600-lira order K-104. Checkout is still spinning. Should they try again?">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/odeme-tekrar.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/odeme-tekrar.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/odeme-tekrar.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/odeme-tekrar.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How a Small Payment Error Can Turn into a Second Charge", "description": "The buyer sees a bank notification for Kıyı Coffee’s 600-lira order K-104. Checkout is still spinning. Should they try again?", "author": {"@type": "Person", "name": "İbrahim Yıldız"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/odeme-tekrar.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/odeme-tekrar.html">TR</a></nav></div></header>
+<main><article style="--accent:#88431f">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Through a Software Architect’s Eyes</nav>
+<h1>How a Small Payment Error Can Turn into a Second Charge</h1>
+<p class="lead">The buyer sees a bank notification for Kıyı Coffee’s 600-lira order K-104. Checkout is still spinning. Should they try again?</p>
+<p>İbrahim Yıldız · Yapay Zekâ Akademi · <span class="cat">Through a Software Architect’s Eyes</span> · 2 min read · Part 2/6</p>
+<details class="series"><summary>Kıyı Coffee · Part 2/6 · All parts</summary><ol><li><a href="ilk-magaza.html">I Built an Online Store with AI. What Comes Next?</a></li><li><strong aria-current="page">How a Small Payment Error Can Turn into a Second Charge</strong></li><li><a href="saas-inceleme.html">How I Review an AI-Built SaaS Product</a></li><li><a href="yuz-bin-kullanici.html">How I Would Prepare an App for 100,000 Users</a></li><li><a href="yapay-zeka-gerekli-mi.html">Does Every Problem Need AI?</a></li><li><a href="yapay-zeka-yatirimi.html">How I Evaluate a Company’s AI Investment</a></li></ol></details>
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Kıyı Coffee · Part 2/6 · Request → Unknown state → Reconcile"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Kıyı Coffee · Part 2/6</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#88431f"/><path d="M-26 -17H26V17H-26Z M0 -8A8 8 0 1 0 .1 -8" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Request</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#88431f" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M0 -24A24 24 0 1 0 .1 -24 M0 -14V0L11 8" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Unknown state</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#88431f" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#88431f"/><path d="M-21 1L-6 16L23 -16" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Reconcile</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Slow down the missing minute</a></li><li><a href="#s2">Recognize the same intent</a></li><li><a href="#s3">Two entries for 600 lira</a></li></ol></aside>
+<h2 id="s1">Slow down the missing minute</h2>
+<p>At 10 am the shop sends a payment request. The waiting screen disconnects. The customer sees a bank entry. A timeout does not establish a decline. A bank alert alone cannot tell the shop which order to mark paid.</p>
+<div class="table"><table><tr><th>Time</th><th>Observation</th><th>Shop action</th></tr><tr><td>10:00</td><td>Request sent</td><td>Keep reference</td></tr><tr><td>10:01</td><td>Reply missing</td><td>Check status</td></tr><tr><td>10:03</td><td>Provider confirms</td><td>Match one payment</td></tr></table></div>
+<h2 id="s2">Recognize the same intent</h2>
+<p>Retrying a request after a network failure differs from ordering again tomorrow. For supported Stripe operations an idempotency key identifies a repeated request. Check your provider’s exact rules. Reusing one order number for every payment can conflate separate instalments or attempts.</p>
+<p>Link payment and packing locally as well. Repeated confirmation should leave a single parcel. Rehearse with your team in the provider’s test environment without real charges.</p>
+<h2 id="s3">Two entries for 600 lira</h2>
+<p>Two entries add to 1,200. One might be pending while the other settled. Authorized staff should compare provider references and statuses. A confirmed duplicate would mean 600 extra. Route it through the approved correction process.</p>
+<blockquote>Use the fictional log to draft customer-visible states. Separate confirmed and pending facts. Give support a checklist without initiating any payment or refund.</blockquote>
+<section class="case"><small>Your turn</small><h3>What can the shop say?</h3><details><summary>Show answer</summary><p>“We’re checking payment for K-104. Please wait for confirmation before paying again.” Provide a way to track status.</p></details></section><nav class="sequence"><a href="ilk-magaza.html"><b>← Previous part</b><br>I Built an Online Store with AI. What Comes Next?</a><a href="saas-inceleme.html"><b>Next part →</b><br>How I Review an AI-Built SaaS Product</a></nav>
+<p>Further reading · <a href="https://docs.stripe.com/api/idempotent_requests">Stripe · Idempotent requests</a></p>
+<section class="cta"><small>Related consulting</small><h2>Product and Code Review</h2><a href="../../en/kod-degerlendirme.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="otomasyon-hatalari.html">What Happens When Your Automation Gets It Wrong? →</a></p><p><a href="pazaryeri.html">Why a Marketplace Payout Falls Short of Expectations →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

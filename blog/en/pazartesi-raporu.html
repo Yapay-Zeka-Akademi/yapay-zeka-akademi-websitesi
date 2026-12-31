@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Automate Your Monday Excel Report | Yapay Zekâ Akademi</title>
+<meta name="description" content="Three branches, three files and a Monday ritual of copying rows. Build next week’s checks while preparing this week’s report.">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/pazartesi-raporu.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Automate Your Monday Excel Report">
+<meta property="og:description" content="Three branches, three files and a Monday ritual of copying rows. Build next week’s checks while preparing this week’s report.">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/pazartesi-raporu.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/pazartesi-raporu.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/pazartesi-raporu.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/pazartesi-raporu.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Automate Your Monday Excel Report", "description": "Three branches, three files and a Monday ritual of copying rows. Build next week’s checks while preparing this week’s report.", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/pazartesi-raporu.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/pazartesi-raporu.html">TR</a></nav></div></header>
+<main><article style="--accent:#146449">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Automate Your Own Work</nav>
+<h1>How to Automate Your Monday Excel Report</h1>
+<p class="lead">Three branches, three files and a Monday ritual of copying rows. Build next week’s checks while preparing this week’s report.</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Automate Your Own Work</span> · 4 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Rows per file · Branch A 20 rows → Branch B 15 rows → Branch C 10 rows"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Rows per file</text><text x="32" y="111">Branch A</text><rect x="200" y="90" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="90" width="265.0" height="28" fill="#146449" rx="5"/><text x="606" y="111" text-anchor="end">20 rows</text><text x="32" y="171">Branch B</text><rect x="200" y="150" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="150" width="198.75" height="28" fill="#dd9623" rx="5"/><text x="606" y="171" text-anchor="end">15 rows</text><text x="32" y="231">Branch C</text><rect x="200" y="210" width="265" height="28" fill="#dce5ec" rx="5"/><rect x="200" y="210" width="132.5" height="28" fill="#146449" rx="5"/><text x="606" y="231" text-anchor="end">10 rows</text></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Turn last week’s report into a test</a></li><li><a href="#s2">From a folder to one table</a></li><li><a href="#s3">Rehearse a missing input</a></li><li><a href="#s4">When branches send different files</a></li><li><a href="#s5">Run a handover drill</a></li><li><a href="#s6">Add two check cells</a></li><li><a href="#s7">A worksheet for your example</a></li></ol></aside>
+<h2 id="s1">Turn last week’s report into a test</h2>
+<p>Copy last week’s approved report and three inputs to a test folder. Preserve the originals. Write down row counts and sales by branch. Reproduce those figures first. Document manual adjustments that might explain any difference.</p>
+<p>If file color or position identifies a branch, create a column for it. Treat order codes as text to preserve leading zeros. Agree on the first day of the week and how refunds appear.</p>
+<h2 id="s2">From a folder to one table</h2>
+<p>In a version of Excel with the folder connector, use the Data menu to import from a folder. Pick a directory containing inputs only. Exclude temporary files and unrelated extensions before combining. Check the sample sheet or table name against the other two files.</p>
+<p>Set types in the Power Query preview. Keep the source filename. Load into a new sheet and place branches in pivot rows with sales summed as values. Save outside the input folder to keep the next refresh from consuming its own report.</p>
+<div class="table"><table><tr><th>Branch</th><th>Expected rows</th><th>Sample sales</th></tr><tr><td>A</td><td>20</td><td>4,000</td></tr><tr><td>B</td><td>15</td><td>3,500</td></tr><tr><td>C</td><td>10</td><td>2,500</td></tr><tr><td>Total</td><td>45</td><td>10,000</td></tr></table></div>
+<h2 id="s3">Rehearse a missing input</h2>
+<p>Move branch B out of the test folder. Refreshing should yield 30 rows and 6,500. The report may still look polished. Maintain an expected branch list on another sheet and compare with the summary. Hold distribution when B is missing.</p>
+<p>Use AI at the end to describe changes in approved aggregates. Before accepting “Branch B sales declined”, confirm its file arrived.</p>
+<h2 id="s4">When branches send different files</h2>
+<p>Last week’s working report changes this Monday. Three differences appear in the folder. Which can you fix and which require a call?</p>
+<p>Read each observation, choose an option and write down your reasoning before opening the answer. If you chose differently, identify the smallest piece of evidence that would change your mind.</p>
+<section class="case"><small>Case 1 / 3</small><h3>Branch A shows order 18 instead of 0018.</h3>
+<ol type="A"><li>Always prepend two zeros.</li><li>Check the source and code length rule first.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Check the source and code length rule first.</strong></p><p>Codes may have five characters. Recover lost characters from the original.</p></details></section>
+<section class="case"><small>Case 2 / 3</small><h3>Branch B renamed sales to revenue.</h3>
+<ol type="A"><li>Ask whether returns are deducted.</li><li>Rename the column back.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Ask whether returns are deducted.</strong></p><p>Renaming can hide a definition change. Compare one transaction under both rules.</p></details></section>
+<section class="case"><small>Case 3 / 3</small><h3>Branch C sent Friday and Friday-final.</h3>
+<ol type="A"><li>Sum both.</li><li>Confirm whether the latter replaces the first.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Confirm whether the latter replaces the first.</strong></p><p>The last file might contain missing orders only. Check counts, shared IDs and the owner’s explanation.</p></details></section>
+<h2 id="s5">Run a handover drill</h2>
+<p>Divide a sheet into input, action and output. Note the source, today’s decision and the result handed over at closing. Use different colors for copying and deciding. The easiest part to automate may occupy only a fraction of the longest task.</p>
+<p>Ask the experienced operator to leave. A substitute tries one fictional record using the sheet alone. When stuck, identify the missing information. Write down knowledge held in memory with an example, or point to the file where it lives.</p>
+<p>Now assume an hour of downtime. Where do new cases wait? Which record do you open first on recovery? Choose a marker separating processed from pending items. Reconcile the temporary list with the original source.</p>
+<h2 id="s6">Add two check cells</h2>
+<p>List branches in A, expected counts in B and refreshed counts in C. Enter =C2-B2 in D2 and repeat for the other branches. Twelve rows instead of fifteen produce minus three. Investigate whether records are missing or filtered.</p>
+<p>Compare expected and imported amounts independently. If counts agree but values differ, sort by amount to spot extra zeros. Use the current closing figures as the baseline. If unavailable, mark the report as unreconciled.</p>
+<h2 id="s7">A worksheet for your example</h2>
+<p>Rewrite these three entries with an example from your own work: scope the task, name the immediate consequence of a bad decision and choose a record you can actually open.</p>
+<dl><dt>Subject</dt><dd>weekly branch closings</dd><dt>Outcome to avoid</dt><dd>mistaking a missing branch for a sales decline</dd><dt>Verification source</dt><dd>independent branch closing totals</dd></dl>
+<p>Further reading · <a href="https://learn.microsoft.com/en-us/power-query/connectors/folder">Microsoft Learn · Power Query Folder</a></p>
+<section class="cta"><small>Related training</small><h2>Automate Your Own Work</h2><a href="../../en/kendi-isini-coz.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="pdf-excel.html">How to Bring PDF Invoices into Excel Automatically →</a></p><p><a href="otomasyon-hatalari.html">What Happens When Your Automation Gets It Wrong? →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

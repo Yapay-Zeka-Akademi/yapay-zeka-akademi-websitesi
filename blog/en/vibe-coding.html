@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is Vibe Coding and Where Does It Get Risky? | Yapay Zekâ Akademi</title>
+<meta name="description" content="“Add a cancel button.” The screen looks perfect. A month later you ask for cancellation numbers and find no records to count.">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/vibe-coding.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Is Vibe Coding and Where Does It Get Risky?">
+<meta property="og:description" content="“Add a cancel button.” The screen looks perfect. A month later you ask for cancellation numbers and find no records to count.">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/vibe-coding.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/vibe-coding.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/vibe-coding.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/vibe-coding.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Vibe Coding and Where Does It Get Risky?", "description": "“Add a cancel button.” The screen looks perfect. A month later you ask for cancellation numbers and find no records to count.", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/vibe-coding.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/vibe-coding.html">TR</a></nav></div></header>
+<main><article style="--accent:#674196">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / From Idea to Product</nav>
+<h1>What Is Vibe Coding and Where Does It Get Risky?</h1>
+<p class="lead">“Add a cancel button.” The screen looks perfect. A month later you ask for cancellation numbers and find no records to count.</p>
+<p>Yapay Zekâ Akademi · <span class="cat">From Idea to Product</span> · 4 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Sample workflow · Cancel → Slot free → Report +1"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Sample workflow</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#674196"/><path d="M-21 -6A22 22 0 0 1 18 -13L22 -6H6 M21 6A22 22 0 0 1 -18 13L-22 6H-6" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Cancel</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#674196" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M0 -24A24 24 0 1 0 .1 -24 M0 -14V0L11 8" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Slot free</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#674196" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#674196"/><path d="M-22 0H22 M0 -22V22" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Report +1</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Building by watching the screen</a></li><li><a href="#s2">Keep changes small</a></li><li><a href="#s3">Review from three viewpoints</a></li><li><a href="#s4">Rewrite a change request</a></li><li><a href="#s5">Read the history of a change</a></li><li><a href="#s6">A worksheet for your example</a></li></ol></aside>
+<h2 id="s1">Building by watching the screen</h2>
+<p>Here vibe coding means describing changes conversationally and iterating on what you see without closely reading generated code. It can quickly reveal whether a screen makes sense. Discovering what happens to a stored record takes a separate question.</p>
+<p>A button could delete a booking, change its status or send a request to staff. All three might show the same green tick. Choosing from screenshots alone leaves a business rule to chance.</p>
+<h2 id="s2">Keep changes small</h2>
+<p>Save a working version you can return to. Change cancellation alone. Mixing in colors, login and reminders makes the cause of a failure harder to isolate.</p>
+<blockquote>When cancellation succeeds, update booking status. Increase cancellations in the sample report. Repeated requests should count once. Before writing code, explain which records change and which screens may be affected.</blockquote>
+<h2 id="s3">Review from three viewpoints</h2>
+<div class="table"><table><tr><th>Reader</th><th>Expectation</th><th>Check</th></tr><tr><td>Customer</td><td>Cancellation visible</td><td>Reopen page</td></tr><tr><td>Staff</td><td>Slot released</td><td>Inspect calendar</td></tr><tr><td>Manager</td><td>One cancellation</td><td>Compare daily summary</td></tr></table></div>
+<p>Sign out and return. A change confined to a temporary list may vanish. Try creating another appointment as well. The latest request may work while an older behavior has regressed.</p>
+<p>Change your process for customer records, real payments or permanent deletion. Use isolated samples and involve someone who can read the change. Hold back any action you cannot show how to undo.</p>
+<h2 id="s4">Rewrite a change request</h2>
+<p>Users cannot find cancellation in the first draft. Read three requests and identify behavior each change should preserve.</p>
+<p>Read each observation, choose an option and write down your reasoning before opening the answer. If you chose differently, identify the smallest piece of evidence that would change your mind.</p>
+<section class="case"><small>Case 1 / 3</small><h3>Only upcoming bookings can be canceled.</h3>
+<ol type="A"><li>Add cancellation to every row.</li><li>Expose the button for eligible upcoming appointments.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Expose the button for eligible upcoming appointments.</strong></p><p>Changing history can distort reports. Align the visible action and the underlying rule.</p></details></section>
+<section class="case"><small>Case 2 / 3</small><h3>Customers tap by accident.</h3>
+<ol type="A"><li>Show date and time before final confirmation.</li><li>Remove every question to simplify cancellation.</li></ol>
+<details><summary>See reasoning</summary><p><strong>A · Show date and time before final confirmation.</strong></p><p>Fewer steps can make errors easier. Verify backing out leaves the record unchanged.</p></details></section>
+<section class="case"><small>Case 3 / 3</small><h3>The canceled slot looks busy after refresh.</h3>
+<ol type="A"><li>Hide the row.</li><li>Compare the saved state with the refreshed calendar.</li></ol>
+<details><summary>See reasoning</summary><p><strong>B · Compare the saved state with the refreshed calendar.</strong></p><p>A visual patch may hide stale data. Check saved state and calendar freshness independently.</p></details></section>
+<h2 id="s5">Read the history of a change</h2>
+<p>Cancellation began on the detail screen, moved to the main list and then gained a colored counter. In the final version, reopening a canceled booking raises the count. Where would you start? With separate versions you can run the same example against each.</p>
+<p>Cancel once in version two, inspect the stored result and repeat in version three. A single stored cancellation suggests checking how the counter refreshes. Two events suggest an earlier problem. These observations give the builder more direction than “still wrong, try again”.</p>
+<h2 id="s6">A worksheet for your example</h2>
+<p>Rewrite these three entries with an example from your own work: scope the task, name the immediate consequence of a bad decision and choose a record you can actually open.</p>
+<dl><dt>Subject</dt><dd>the calendar reopened after cancellation</dd><dt>Outcome to avoid</dt><dd>counting one cancellation several times</dd><dt>Verification source</dt><dd>the same test record across versions</dd></dl>
+
+<section class="cta"><small>Related training</small><h2>From Idea to Product</h2><a href="../../en/fikirden-urune.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="kod-bilmeden.html">Can You Build an App Without Knowing How to Code? →</a></p><p><a href="calisan-kod.html">Why AI-Generated Code Can Work and Still Cause Trouble →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>

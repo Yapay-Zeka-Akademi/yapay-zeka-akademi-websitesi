@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconciling Payments Without Counting Them Twice | Yapay Zekâ Akademi</title>
+<meta name="description" content="One transfer covers two invoices. Another invoice is paid in three parts. Here is where amount matching needs to stop.">
+<link rel="canonical" href="https://yapayzekaakademi.com.tr/blog/en/muhasebe-mutabakat.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reconciling Payments Without Counting Them Twice">
+<meta property="og:description" content="One transfer covers two invoices. Another invoice is paid in three parts. Here is where amount matching needs to stop.">
+<meta property="og:url" content="https://yapayzekaakademi.com.tr/blog/en/muhasebe-mutabakat.html">
+<meta property="og:image" content="https://yapayzekaakademi.com.tr/images/etkinlik-salon.jpg">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../blog.css">
+<link rel="alternate" hreflang="tr" href="https://yapayzekaakademi.com.tr/blog/tr/muhasebe-mutabakat.html">
+<link rel="alternate" hreflang="en" href="https://yapayzekaakademi.com.tr/blog/en/muhasebe-mutabakat.html">
+<link rel="alternate" hreflang="x-default" href="https://yapayzekaakademi.com.tr/blog/tr/muhasebe-mutabakat.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Reconciling Payments Without Counting Them Twice", "description": "One transfer covers two invoices. Another invoice is paid in three parts. Here is where amount matching needs to stop.", "author": {"@type": "Organization", "name": "Yapay Zekâ Akademi"}, "inLanguage": "en", "mainEntityOfPage": "https://yapayzekaakademi.com.tr/blog/en/muhasebe-mutabakat.html"}</script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="../../en/index.html">Yapay Zekâ Akademi</a>
+<nav><a href="../../en/index.html#paketler">Training</a><a href="../../en/index.html#danismanlik">Consulting</a><a href="index.html">Blog</a><a href="../../en/index.html#iletisim">Contact</a><a class="language" lang="tr" hreflang="tr" href="../tr/muhasebe-mutabakat.html">TR</a></nav></div></header>
+<main><article style="--accent:#116452">
+<nav class="crumb"><a href="../../en/index.html">Home</a> / <a href="index.html">Blog</a> / Industry guides</nav>
+<h1>Reconciling Payments Without Counting Them Twice</h1>
+<p class="lead">One transfer covers two invoices. Another invoice is paid in three parts. Here is where amount matching needs to stop.</p>
+<p>Yapay Zekâ Akademi · <span class="cat">Industry guides</span> · 2 min read</p>
+
+<figure><svg viewBox="0 0 640 278" role="img" aria-label="Sample workflow · Bank entry → Match invoices → Balance"><rect width="640" height="278" fill="#f0f5f8"/><path d="M32 41h26" stroke="#d28c17" stroke-width="6"/><text x="73" y="49">Sample workflow</text><g transform="translate(106.66666666666667 136)"><circle r="46" fill="#116452"/><path d="M-26 -17H26V17H-26Z M0 -8A8 8 0 1 0 .1 -8" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Bank entry</text></g><path d="M164.66666666666666 136H262.0l-8 -7m8 7l-8 7" stroke="#116452" stroke-width="3" fill="none"/><g transform="translate(320.0 136)"><circle r="46" fill="#f6bf56"/><path d="M-20 -27H20V27H-20Z M-10 -12H10 M-10 0H10 M-10 12H2" stroke="#12355b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Match invoices</text></g><path d="M378.0 136H475.33333333333337l-8 -7m8 7l-8 7" stroke="#116452" stroke-width="3" fill="none"/><g transform="translate(533.3333333333334 136)"><circle r="46" fill="#116452"/><path d="M-21 1L-6 16L23 -16" stroke="white" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text y="92" text-anchor="middle">Balance</text></g></svg></figure>
+<aside><strong>In this article</strong><ol><li><a href="#s1">Allocate one transfer across invoices</a></li><li><a href="#s2">Where can AI help?</a></li><li><a href="#s3">Price the review queue</a></li></ol></aside>
+<h2 id="s1">Allocate one transfer across invoices</h2>
+<p>A wholesaler invoices one customer for 700 and 500 lira. A single 1,200 transfer references both invoices. Duplicating the bank row beside each invoice doubles apparent receipts. Keep one transfer and a separate allocation table.</p>
+<div class="table"><table><tr><th>Transfer</th><th>Invoice</th><th>Allocated</th></tr><tr><td>B17</td><td>F101</td><td>700</td></tr><tr><td>B17</td><td>F102</td><td>500</td></tr><tr><td>B18</td><td>F103</td><td>300</td></tr></table></div>
+<p>If F103 is 900, the balance after B18 is 600. Another 300 next day may be a separate instalment. Verify the bank reference before calling it a duplicate import.</p>
+<h2 id="s2">Where can AI help?</h2>
+<blockquote>Extract possible invoice references from sample descriptions. Show the supporting phrase and list ambiguities. Do not close invoices or ask for customer or account details.</blockquote>
+<p>Compute totals in the sheet. Compare allocation with each bank amount and inspect the remaining balance per invoice. Equal totals can still conceal a wrong customer.</p>
+<h2 id="s3">Price the review queue</h2>
+<p>Sixty entries at two minutes cost two hours. Reviewing suggestions at half a minute each plus four extra minutes for ten ambiguous entries costs 70 minutes. Subtract file preparation from the remaining 50.</p>
+<section class="case"><small>Your turn</small><h3>A transfer is 20 short. What now?</h3><details><summary>Show answer</summary><p>Leave the difference open. Verify whether it reflects a deduction, underpayment or something else.</p></details></section>
+
+<section class="cta"><small>Related training</small><h2>Automate Your Own Work</h2><a href="../../en/kendi-isini-coz.html">Explore the service →</a></section>
+<h2>Related articles</h2><p><a href="pdf-excel.html">How to Bring PDF Invoices into Excel Automatically →</a></p><p><a href="pazaryeri.html">Why a Marketplace Payout Falls Short of Expectations →</a></p>
+<a href="index.html">← All articles</a>
+</article></main>
+<footer><div class="wrap row"><a href="../../en/index.html">Yapay Zekâ Akademi</a><a href="mailto:egitim@yapayzekaakademi.com.tr">egitim@yapayzekaakademi.com.tr</a><a href="../../en/kvkk-ve-gizlilik.html">Privacy and KVKK</a></div></footer>
+</body></html>
