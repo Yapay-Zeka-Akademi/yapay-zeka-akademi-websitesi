@@ -68,9 +68,11 @@ aside,blockquote{padding:15px}
 details{margin-top:15px;border-top:1px solid #d1dce4;padding-top:12px}
 summary{cursor:pointer;padding:6px 0}
 @media(max-width:500px){svg{font-size:23px}.case{padding:16px}}
+@media(max-width:360px){figure{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}figure svg{font-size:24px}}
 dl{padding:0 20px;background:#f5f8fb;border-radius:10px}
 dt{font-size:16px;font-weight:700;color:var(--accent);padding-top:14px}
 dd{margin:0;padding-bottom:14px}
+dd small a{padding:3px 0}
 dd:not(:last-child){border-bottom:1px solid #d1dce4}
 dd::first-letter{text-transform:uppercase}
 blockquote{border-radius:0 10px 10px 0}
